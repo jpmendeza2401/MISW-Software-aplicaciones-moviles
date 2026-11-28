@@ -9,6 +9,7 @@ Feature: HU07 Crear un álbum
     When toco el botón de crear álbum
     And veo el formulario de crear álbum
     And lleno el formulario de crear álbum con datos válidos
+    And dejo desactivada la opción de agregar a mi colección
     And toco el botón de guardar álbum
     Then veo el listado de álbumes
     And veo en el listado el álbum que creé

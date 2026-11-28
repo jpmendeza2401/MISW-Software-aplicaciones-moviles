@@ -116,18 +116,47 @@ When('espero a que cargue el listado de álbumes', async function () {
   });
 });
 
+// Borde inferior del área útil: el tope de la barra de navegación inferior si existe,
+// si no, el alto de la ventana. Lo que queda debajo no se ve aunque UiAutomator lo liste.
+async function bordeInferiorVisible(driver) {
+  const barras = await driver.$$(byId('bottomNavigation'));
+  if (barras.length > 0) return (await barras[0].getLocation()).y;
+  return (await driver.getWindowSize()).height;
+}
+
+// Elementos con ese id que quedan completos por encima del borde.
+async function completosSobre(driver, id, borde) {
+  const visibles = [];
+  for (const el of await driver.$$(byId(id))) {
+    const { y } = await el.getLocation();
+    const { height } = await el.getSize();
+    if (y + height <= borde) visibles.push(el);
+  }
+  return visibles;
+}
+
 Then('veo al menos un álbum con nombre y artista', async function () {
-  const nombres = await this.driver.$$(byId('albumName'));
-  const artistas = await this.driver.$$(byId('albumArtist'));
+  // Solo cuentan las tarjetas completas: la última suele quedar cortada por la barra
+  // inferior, con el nombre visible y la línea de artista oculta detrás de la barra.
+  const borde = await bordeInferiorVisible(this.driver);
+  const artistas = await completosSobre(this.driver, 'albumArtist', borde);
+  const nombres = [];
+  for (const el of await completosSobre(this.driver, 'albumName', borde)) {
+    // La línea de artista va justo debajo del nombre: se exige solo si cabe en pantalla.
+    const { y } = await el.getLocation();
+    const { height } = await el.getSize();
+    if (y + height * 2.5 <= borde) nombres.push(el);
+  }
   assert.ok(nombres.length > 0, 'La lista de álbumes está vacía');
-  assert.strictEqual(
-    artistas.length, nombres.length,
-    'Hay álbumes que no muestran la línea de artista'
+  assert.ok(
+    artistas.length >= nombres.length,
+    `Hay álbumes que no muestran la línea de artista (${nombres.length} nombres, ${artistas.length} artistas)`
   );
   for (const n of nombres) {
     assert.ok((await n.getText()).trim().length > 0, 'Hay un álbum sin nombre');
   }
   for (const a of artistas) {
+    // Un álbum sin intérpretes muestra «Sin artista asociado»: también cuenta como línea de artista.
     assert.ok((await a.getText()).trim().length > 0, 'Hay un álbum con la línea de artista vacía');
   }
 });
@@ -395,12 +424,37 @@ async function escribir(driver, id, valor) {
 }
 
 // Selecciona una opción de una lista desplegable (AutoCompleteTextView sin teclado).
+// La lista se dibuja en una ventana emergente aparte; UiAutomator2 por defecto solo mira la
+// ventana principal, así que se activa enableMultiWindows. Si la opción sigue sin aparecer,
+// se escribe el valor en el campo (la app valida el texto contra la misma lista de valores).
 async function seleccionar(driver, id, opcion) {
+  try { await driver.updateSettings({ enableMultiWindows: true }); } catch (e) { /* no soportado */ }
   const campo = await scrollHasta(driver, id);
   await campo.click();
-  const item = await driver.$(`android=new UiSelector().text("${opcion}")`);
-  await item.waitForDisplayed({ timeout: ESPERA_MS, timeoutMsg: `No apareció la opción "${opcion}"` });
-  await item.click();
+  const item = await driver.$(
+    `android=new UiSelector().className("android.widget.CheckedTextView").text("${opcion}")`
+  );
+  let elegido = false;
+  try {
+    await item.waitForDisplayed({ timeout: 5000 });
+    await item.click();
+    elegido = true;
+  } catch (e) {
+    // La opción no es visible para UiAutomator: se usa el respaldo.
+  }
+  if (!elegido) {
+    await campo.setValue(opcion);
+  }
+  await cerrarTeclado(driver);
+  // Si quedó abierta la lista, se cierra tocando el título del formulario (no navega).
+  const sigueAbierta = await driver.$$(
+    `android=new UiSelector().className("android.widget.CheckedTextView")`
+  );
+  if (sigueAbierta.length > 0) {
+    try { await (await driver.$(byId('toolbar'))).click(); } catch (e) { /* sin efecto */ }
+  }
+  const texto = (await (await scrollHasta(driver, id)).getText()).trim();
+  assert.strictEqual(texto, opcion, `El campo "${id}" quedó con "${texto}" en vez de "${opcion}"`);
   await driver.pause(300);
 }
 
@@ -450,9 +504,44 @@ When('escribo la portada {string}', async function (valor) {
   await escribir(this.driver, 'coverInput', valor);
 });
 
+// Toca «Guardar álbum» y confirma que el toque llegó: la app empieza a guardar («Guardando…»),
+// muestra un error de validación o vuelve al listado. Si nada de eso pasa (por ejemplo, porque
+// una lista desplegable abierta encima del botón se tragó el toque), cierra lo que esté abierto y
+// vuelve a tocar. Repetir es seguro: la app ignora un segundo envío mientras guarda.
+async function guardoAlgo(driver) {
+  // La pantalla puede cerrarse en cualquier momento entre una consulta y otra (guardó con
+  // éxito y volvió al listado): si un elemento desaparece a mitad de camino, cuenta como éxito.
+  try {
+    if (!(await existe(driver, 'saveButton'))) return true; // ya volvió al listado
+    const errores = await driver.$$(byId('errorText'));
+    if (errores.length > 0 && (await errores[0].isDisplayed())) return true;
+    const botones = await driver.$$(byId('saveButton'));
+    if (botones.length === 0) return true;
+    return (await botones[0].getText()).trim() !== 'Guardar álbum';
+  } catch (e) {
+    return !(await existe(driver, 'saveButton'));
+  }
+}
+
 When('toco el botón de guardar álbum', async function () {
-  const boton = await scrollHasta(this.driver, 'saveButton');
-  await boton.click();
+  for (let intento = 1; intento <= 3; intento++) {
+    await cerrarTeclado(this.driver);
+    const abiertas = await this.driver.$$(
+      'android=new UiSelector().className("android.widget.CheckedTextView")'
+    );
+    if (abiertas.length > 0) {
+      try { await (await this.driver.$(byId('toolbar'))).click(); } catch (e) { /* sin efecto */ }
+      await this.driver.pause(400);
+    }
+    const boton = await scrollHasta(this.driver, 'saveButton');
+    await boton.click();
+    const limite = Date.now() + 3000;
+    while (Date.now() < limite) {
+      if (await guardoAlgo(this.driver)) return;
+      await this.driver.pause(300);
+    }
+  }
+  assert.fail('Se tocó «Guardar álbum» tres veces y la app no reaccionó');
 });
 
 Then('veo el error del formulario de álbum {string}', async function (mensaje) {
@@ -475,10 +564,37 @@ Then('veo en el listado el álbum que creé', async function () {
 
 // ---------- HU11: agregar el álbum a la colección (dentro de crear álbum) ----------
 
+// El interruptor «Agregar a mi colección» se deja en el estado pedido sin tocarlo a ciegas:
+// un toque de más (por ejemplo, uno que atraviesa la lista desplegable del sello, que se abre
+// encima) lo invertiría. Se lee su estado, se toca solo si hace falta y se verifica el resultado.
+async function interruptorActivo(driver) {
+  const interruptor = await scrollHasta(driver, 'associateSwitch');
+  return (await interruptor.getAttribute('checked')) === 'true';
+}
+
+async function dejarInterruptor(driver, activo) {
+  if ((await interruptorActivo(driver)) !== activo) {
+    await (await scrollHasta(driver, 'associateSwitch')).click();
+    await driver.pause(400);
+  }
+  assert.strictEqual(await interruptorActivo(driver), activo,
+    `El interruptor «Agregar a mi colección» debía quedar ${activo ? 'activado' : 'desactivado'}`);
+}
+
 When('activo la opción de agregar a mi colección', async function () {
-  const interruptor = await scrollHasta(this.driver, 'associateSwitch');
-  await interruptor.click();
-  await this.driver.pause(300);
+  await dejarInterruptor(this.driver, true);
+  // Con la opción activa se deben poder llenar precio y estado.
+  await scrollHasta(this.driver, 'priceInput');
+  await scrollHasta(this.driver, 'statusInput');
+});
+
+When('dejo desactivada la opción de agregar a mi colección', async function () {
+  await dejarInterruptor(this.driver, false);
+  // Sin la opción, precio y estado no se muestran ni se piden.
+  assert.strictEqual(await scrollSiExiste(this.driver, 'priceInput'), false,
+    'Con la opción desactivada no debería pedirse el precio');
+  assert.strictEqual(await scrollSiExiste(this.driver, 'statusInput'), false,
+    'Con la opción desactivada no debería pedirse el estado');
 });
 
 Then('veo el campo de precio y estado', async function () {

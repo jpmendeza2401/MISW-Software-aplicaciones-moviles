@@ -7,7 +7,8 @@
     "test": "kraken-node run",
     "evidencias": "node scripts/evidencias.js",
     "videos-wiki": "node scripts/videos-wiki.js",
-    "doctor": "kraken-node doctor"
+    "doctor": "kraken-node doctor",
+    "solo": "node scripts/solo.js"
   },
   "dependencies": {
     "kraken-node": "*"
