@@ -1,6 +1,6 @@
 Feature: HU08 Asociar tracks a un álbum
 
-  # Defecto conocido (issue #__, misma causa que el de HU11): la app confirma «Track agregado», pero la
+  # Defecto conocido (issue #112, misma causa que el de HU11): la app confirma «Track agregado», pero la
   # lista de tracks del detalle no muestra todos los elementos (el álbum 100 tiene 7 tracks en el backend y
   # la app muestra 4). Este escenario falla mientras exista el defecto; cuando se corrija, vuelve a features/.
   # Escribe en el backend: cada corrida agrega un track «Track E2E <número>» al primer álbum.
