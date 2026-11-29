@@ -321,12 +321,12 @@ técnica. El cronograma semanal (S1 a S8) está en el documento de detalle.
 
 | # | Defecto | HU | Severidad | Cómo se detectó | Issue | Estado |
 |---|---|---|---|---|---|---|
-| D1 | Las listas del detalle no muestran todos sus elementos: tracks (7 en el backend, 4 en la app) y colección del coleccionista (10 en el backend, 2 en la app). Causa probable: `RecyclerView` con `wrap_content` y `nestedScrollingEnabled="false"` dentro de un `ScrollView` | HU02, HU08, HU06, HU11 | Alta | Escenarios CA08.1 y CA11.1, confirmado contra la API | #__ | Abierto |
+| D1 | Las listas del detalle no muestran todos sus elementos: tracks (7 en el backend, 4 en la app) y colección del coleccionista (10 en el backend, 2 en la app). Causa probable: `RecyclerView` con `wrap_content` y `nestedScrollingEnabled="false"` dentro de un `ScrollView` | HU02, HU08, HU06, HU11 | Alta | Escenarios CA08.1 y CA11.1, confirmado contra la API | [#112](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/112) | Abierto |
 | D2 | El comentario publicado no aparece en la lista. El backend sí lo guarda, y la lista de comentarios tiene la misma estructura que D1: probablemente la misma causa | HU09 | Alta | Escenario CA09.1b | [#86](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/86) | Abierto |
 | D3 | Al abrir el teclado, el formulario de comentario queda oculto | HU09 | Alta | Exploratoria | [#87](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/87) | Corregido en PR #107; pendiente reactivar CA09.5 |
-| D4 | La portada acepta cualquier URL http(s), aunque no sea una imagen | HU07 | Baja | Revisión de datos del backend | #__ | Abierto |
-| D5 | En la colección, «Identificador» muestra el id de la asociación, no el del álbum, y la tarjeta no muestra el nombre del álbum | HU06, HU11 | Baja | Revisión de la API | #__ | Abierto |
-| A1–A9 | Hallazgos de accesibilidad (sección 9) | Varias | Media/Baja | Accessibility Scanner | #__ | Abierto |
+| D4 | La portada acepta cualquier URL http(s), aunque no sea una imagen | HU07 | Baja | Revisión de datos del backend | [#113](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/113) | Abierto |
+| D5 | En la colección, «Identificador» muestra el id de la asociación, no el del álbum, y la tarjeta no muestra el nombre del álbum | HU06, HU11 | Baja | Revisión de la API | [#114](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/114) | Abierto |
+| A1–A9 | Hallazgos de accesibilidad (sección 9) | Varias | Media/Baja | Accessibility Scanner | [#115](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/115) (media) · [#116](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/116) (baja) | Abierto |
 
 ## 13. Criterios de entrada y de salida
 

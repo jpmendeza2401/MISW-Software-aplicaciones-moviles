@@ -1203,7 +1203,7 @@
     {
       "archivo": "pendientes/hu08_tracks_no_muestra_todos_bug.feature.txt",
       "nombre": "CA08.1 El coleccionista agrega un track a un álbum",
-      "motivo": "Defecto conocido (issue #__, misma causa que el de HU11): la app confirma «Track agregado», pero la lista de tracks del detalle no muestra todos los elementos (el álbum 100 tiene 7 tracks en el backend y la app muestra 4). Este escenario falla mientras exista el defecto; cuando se corrija, vuelve a features/. Escribe en el backend: cada corrida agrega un track «Track E2E <número>» al primer álbum."
+      "motivo": "Defecto conocido (issue #112, misma causa que el de HU11): la app confirma «Track agregado», pero la lista de tracks del detalle no muestra todos los elementos (el álbum 100 tiene 7 tracks en el backend y la app muestra 4). Este escenario falla mientras exista el defecto; cuando se corrija, vuelve a features/. Escribe en el backend: cada corrida agrega un track «Track E2E <número>» al primer álbum."
     },
     {
       "archivo": "pendientes/hu09_comentario_no_aparece_bug.feature.txt",
@@ -1218,7 +1218,7 @@
     {
       "archivo": "pendientes/hu11_coleccion_no_muestra_album_bug.feature.txt",
       "nombre": "CA11.1 El coleccionista crea un álbum y lo agrega a su colección",
-      "motivo": "Defecto conocido (issue #__): la app confirma «Álbum creado», pero el álbum no aparece en la pestaña Álbumes del coleccionista con el precio registrado. Este escenario falla mientras exista el defecto; cuando se corrija, vuelve a features/ como prueba de regresión. Escribe en el backend: crea un álbum y lo asocia al coleccionista de prueba con un precio único por corrida, que es lo que se busca después en su detalle."
+      "motivo": "Defecto conocido (issue #112): la app confirma «Álbum creado», pero el álbum no aparece en la pestaña Álbumes del coleccionista con el precio registrado. Este escenario falla mientras exista el defecto; cuando se corrija, vuelve a features/ como prueba de regresión. Escribe en el backend: crea un álbum y lo asocia al coleccionista de prueba con un precio único por corrida, que es lo que se busca después en su detalle."
     }
   ]
 }
