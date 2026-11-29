@@ -1,0 +1,56 @@
+A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de AplicacionVinilos. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
+
+Etiqueta del elemento
+[0,72][112,184]
+Es posible que este elemento no tenga una etiqueta que pueda leer un lector de pantalla.
+
+Contraste de la imagen
+com.example.aplicacionvinilos:id/navigation_bar_item_icon_view
+¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?
+La relación de contraste de la imagen es 2,58. Esta relación se basa en un color de primer plano estimado de #9F8350 y un color de fondo estimado de #4A4458. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+Contraste del texto
+com.example.aplicacionvinilos:id/collectorInitials
+¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?
+La relación de contraste del texto del elemento es 1,99. Esta cifra se basa en un color de primer plano estimado de #55504A y un color de fondo estimado de #24221F. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 3,00 o a un valor superior. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+
+Contraste del texto
+com.example.aplicacionvinilos:id/collectorId
+¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?
+La relación de contraste del texto del elemento es 1,99. Esta cifra se basa en un color de primer plano estimado de #55504A y un color de fondo estimado de #24221F. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4,50 o a un valor superior.
+
+Contraste del texto
+[72,1004][148,1037]
+¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?
+La relación de contraste del texto del elemento es 1,03. Esta cifra se basa en un color de primer plano estimado de #100F0D y un color de fondo estimado de #141218. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4,50 o a un valor superior.
+
+Descripciones de elementos
+com.example.aplicacionvinilos:id/navigation_albums
+Hay varios elementos con la misma descripción.
+El texto hablado de este elemento en el que se puede hacer clic: "Álbumes" es idéntico al de otros 1 elementos.
+
+Ajuste de texto
+com.example.aplicacionvinilos:id/collectorInitials
+Esta TextView tiene un tamaño fijo y un texto ajustable.
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+
+Ajuste de texto
+com.example.aplicacionvinilos:id/toolbar
+Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable.
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+Texto no expuesto
+[40,864][253,960]
+Posible texto detectado: Teléfono:
+Comprueba que la etiqueta de accesibilidad de este elemento incluya su texto de forma visible.
+
+Texto no expuesto
+[253,864][466,960]
+Posible texto detectado: 3012357936
+Comprueba que la etiqueta de accesibilidad de este elemento incluya su texto de forma visible.
+
+Texto no expuesto
+com.example.aplicacionvinilos:id/albumsList
+Posible texto detectado: Notas
+Comprueba que la etiqueta de accesibilidad de este elemento incluya su texto de forma visible.
+

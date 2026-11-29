@@ -1,0 +1,32 @@
+A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de AplicacionVinilos. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
+
+Elemento táctil
+[28,1372][692,1440]
+¿Por qué no agrandas este elemento en el que se puede hacer clic?
+Este elemento tiene una altura de 34dp. ¿Por qué no la aumentas a 48dp o a un valor superior?
+
+Contraste de la imagen
+com.example.aplicacionvinilos:id/albumCover
+¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?
+La relación de contraste de la imagen es 2,27. Esta relación se basa en un color de primer plano estimado de #FE812D y un color de fondo estimado de #FEF4D0. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+Contraste de la imagen
+[624,1432][672,1440]
+¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?
+La relación de contraste de la imagen es 1,01. Esta relación se basa en un color de primer plano estimado de #1A1916 y un color de fondo estimado de #1B1A17. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+Contraste de la imagen
+com.example.aplicacionvinilos:id/navigation_bar_item_icon_view
+¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?
+La relación de contraste de la imagen es 2,58. Esta relación se basa en un color de primer plano estimado de #9F8350 y un color de fondo estimado de #4A4458. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+Ajuste de texto
+com.example.aplicacionvinilos:id/toolbar
+Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable.
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+Descripciones de elementos
+[32,101][203,155]
+Hay varios elementos con la misma descripción.
+El texto hablado de este elemento en el que no se puede hacer clic: "Álbumes" es idéntico al de otros 1 elementos.
+
