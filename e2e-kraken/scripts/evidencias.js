@@ -4,7 +4,8 @@
 //
 //   npm run evidencias                 (desde e2e-kraken/, con UN dispositivo en `adb devices`)
 //
-// Resultado en docs/pruebas/iteracion-2/<fecha>_<modelo>/
+// Resultado en docs/pruebas/iteracion-<N>/<fecha>_<modelo>/  (N = variable ITERACION, por defecto 3:
+//   ITERACION=4 npm run evidencias)
 //   index.html         reporte consolidado (abrir en el navegador)
 //   resultados.json    los mismos datos, en bruto
 //   videos/<HU>/       un .mp4 por escenario
@@ -21,7 +22,8 @@ const path = require('path');
 
 const RAIZ = path.resolve(__dirname, '..');            // e2e-kraken/
 const REPO = path.resolve(RAIZ, '..');
-const SALIDA_BASE = path.join(REPO, 'docs', 'pruebas', 'iteracion-2');
+const ITERACION = process.env.ITERACION || '3';
+const SALIDA_BASE = path.join(REPO, 'docs', 'pruebas', `iteracion-${ITERACION}`);
 
 const sh = (cmd, args) => {
   try { return execFileSync(cmd, args, { cwd: REPO, encoding: 'utf8' }).trim(); }
@@ -283,7 +285,7 @@ function html(r, escenarios, apartados) {
   code { font-size: .85em; }
 </style></head><body><main>
   <h1>Resultados de las pruebas E2E · Vinilos</h1>
-  <p class="sub">Suite automatizada con Kraken (Cucumber + Appium) sobre las historias de usuario de las iteraciones 1 y 2.</p>
+  <p class="sub">Suite automatizada con Kraken (Cucumber + Appium) sobre las historias de usuario de las iteraciones 1 a ${ITERACION}.</p>
   <p class="veredicto">${veredicto}</p>
   <dl class="datos">
     <div><dt>Fecha de la corrida</dt><dd>${esc(r.fecha)}</dd></div>
