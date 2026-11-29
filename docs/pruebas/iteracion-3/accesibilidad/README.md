@@ -105,13 +105,13 @@ Agrupados por elemento. Severidad: **Alta** impide usar una función con tecnolo
 
 | # | Pantalla | Elemento | Tipo | Detalle | Severidad | Issue |
 |---|---|---|---|---|---|---|
-| A1 | Detalle de coleccionista (HU06) | Flecha de volver (`toolbar`) | Etiqueta | Sin etiqueta: TalkBack no dice qué hace. Las demás pantallas sí la tienen (`navigationContentDescription="@string/volver"`). Scanner: pantallas 13, 14, 15, 19, 20 | Media | [COMPLETAR] |
-| A2 | Barra de navegación inferior (todas) | Íconos (`navigation_bar_item_icon_view`) | Contraste de imagen | Ícono del ítem seleccionado `#9F8350` sobre `#4A4458`: 2,58:1 (mínimo 3:1 para íconos). 25 pantallas | Media | [COMPLETAR] |
-| A3 | Inicio de sesión | Pie «Groove Audiophile Vinyl Archive © Edición Limitada» | Contraste de texto | `#575048` sobre `#121113`: 2,37:1 (mínimo 4,5:1) | Media | [COMPLETAR] |
-| A4 | Detalle de álbum (HU08) | Campos de track (`trackNameInput`, `trackDurationInput`) y `addTrackButton` | Texto no expuesto | Las etiquetas «Nombre *», «Duración (m:ss) *», el ejemplo «Ej. 5:05» y el mensaje de error no están asociados a su campo: TalkBack lee el campo sin decir qué dato pide | Media | [COMPLETAR] |
-| A5 | Crear álbum (HU07) y detalle de álbum (HU08) | Texto de ayuda de los campos (`dateInput`, `genreInput`, `trackDurationInput`) | Contraste de texto | Placeholder `#7E7774` sobre `#242126`: 3,62:1 (mínimo 4,5:1) | Baja | [COMPLETAR] |
-| A6 | Detalle de álbum (HU02) | Duración de cada track (`trackDuration`) | Contraste de texto | `#7E7774` sobre `#121113`: 4,28:1, apenas bajo 4,5:1 | Baja | [COMPLETAR] |
-| A7 | Barra superior (todas), botones de inicio de sesión, iniciales del coleccionista (`collectorInitials`) | Contenedores con alto fijo | Ajuste de texto | Con la fuente del sistema agrandada el texto puede recortarse. Verificar con «Tamaño de fuente» al máximo | Baja | [COMPLETAR] |
+| A1 | Detalle de coleccionista (HU06) | Flecha de volver (`toolbar`) | Etiqueta | Sin etiqueta: TalkBack no dice qué hace. Las demás pantallas sí la tienen (`navigationContentDescription="@string/volver"`). Scanner: pantallas 13, 14, 15, 19, 20 | Media | [#115](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/115) |
+| A2 | Barra de navegación inferior (todas) | Íconos (`navigation_bar_item_icon_view`) | Contraste de imagen | Ícono del ítem seleccionado `#9F8350` sobre `#4A4458`: 2,58:1 (mínimo 3:1 para íconos). 25 pantallas | Media | [#115](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/115) |
+| A3 | Inicio de sesión | Pie «Groove Audiophile Vinyl Archive © Edición Limitada» | Contraste de texto | `#575048` sobre `#121113`: 2,37:1 (mínimo 4,5:1) | Media | [#115](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/115) |
+| A4 | Detalle de álbum (HU08) | Campos de track (`trackNameInput`, `trackDurationInput`) y `addTrackButton` | Texto no expuesto | Las etiquetas «Nombre *», «Duración (m:ss) *», el ejemplo «Ej. 5:05» y el mensaje de error no están asociados a su campo: TalkBack lee el campo sin decir qué dato pide | Media | [#115](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/115) |
+| A5 | Crear álbum (HU07) y detalle de álbum (HU08) | Texto de ayuda de los campos (`dateInput`, `genreInput`, `trackDurationInput`) | Contraste de texto | Placeholder `#7E7774` sobre `#242126`: 3,62:1 (mínimo 4,5:1) | Baja | [#116](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/116) |
+| A6 | Detalle de álbum (HU02) | Duración de cada track (`trackDuration`) | Contraste de texto | `#7E7774` sobre `#121113`: 4,28:1, apenas bajo 4,5:1 | Baja | [#116](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/116) |
+| A7 | Barra superior (todas), botones de inicio de sesión, iniciales del coleccionista (`collectorInitials`) | Contenedores con alto fijo | Ajuste de texto | Con la fuente del sistema agrandada el texto puede recortarse. Verificar con «Tamaño de fuente» al máximo | Baja | [#116](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/116) |
 | A8 | Listado de álbumes, coleccionistas, inicio de sesión | Títulos «Álbumes», «Coleccionistas», «Groove» | Descripción duplicada | El título de la pantalla repite el texto del ítem de la barra inferior (o el logo repite el nombre): TalkBack anuncia dos veces lo mismo | Baja | — (mejora) |
 
 ### Sugerencias descartadas (falsos positivos)
@@ -151,7 +151,7 @@ relevante es el tamaño táctil:
 
 | # | Pantalla | Elemento | Tipo | Detalle | Severidad | Issue |
 |---|---|---|---|---|---|---|
-| A9 | Varias (según el informe: botones, íconos, navegación y controles de listas) | [COMPLETAR: elementos exactos, a partir de los `reportN.txt` del segundo dispositivo] | Elemento táctil | Áreas táctiles de 40 × 40 dp (mínimo 48 × 48 dp). No aparecieron en el Honor: el resultado depende del dispositivo (densidad de pantalla) o de pantallas no recorridas en la primera corrida | Media | [COMPLETAR] |
+| A9 | Varias (según el informe: botones, íconos, navegación y controles de listas) | [COMPLETAR: elementos exactos, a partir de los `reportN.txt` del segundo dispositivo] | Elemento táctil | Áreas táctiles de 40 × 40 dp (mínimo 48 × 48 dp). No aparecieron en el Honor: el resultado depende del dispositivo (densidad de pantalla) o de pantallas no recorridas en la primera corrida | Media | [#115](https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/115) |
 
 ## 7. Buenas prácticas ya presentes
 

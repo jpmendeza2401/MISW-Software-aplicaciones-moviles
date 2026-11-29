@@ -1,6 +1,6 @@
 Feature: HU11 Agregar un álbum a la colección del coleccionista
 
-  # Defecto conocido (issue #__): la app confirma «Álbum creado», pero el álbum no aparece en
+  # Defecto conocido (issue #112): la app confirma «Álbum creado», pero el álbum no aparece en
   # la pestaña Álbumes del coleccionista con el precio registrado. Este escenario falla mientras
   # exista el defecto; cuando se corrija, vuelve a features/ como prueba de regresión.
   # Escribe en el backend: crea un álbum y lo asocia al coleccionista de prueba con un
