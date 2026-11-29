@@ -52,6 +52,12 @@
 
 ## 4. Prueba con TalkBack
 
+> **Estado en esta iteración: no completada.** Se activó TalkBack en el dispositivo, pero el recorrido de los
+> flujos no se terminó: navegar solo con gestos requiere práctica previa que no se alcanzó en la sesión. Queda
+> como deuda técnica de pruebas para la siguiente iteración, junto con la prueba de fuente grande (confirmar A7).
+> Los hallazgos A1 y A4 (etiquetas) provienen del Scanner y de la revisión de layouts, y son los que TalkBack
+> debería confirmar.
+
 Activar TalkBack y completar, solo con gestos de TalkBack, estos flujos. Anotar si algo no se anuncia, se
 anuncia mal o no se puede alcanzar.
 
@@ -121,6 +127,31 @@ Agrupados por elemento. Severidad: **Alta** impide usar una función con tecnolo
 En el listado de álbumes el botón flotante «+» (crear álbum) tapa la flecha de la última tarjeta visible
 (pantalla 9). No impide el uso (la tarjeta completa es tocable), pero conviene dejar espacio inferior en la lista.
 
+### Revisión complementaria en un segundo dispositivo
+
+El equipo hizo una segunda revisión con Accessibility Scanner el mismo día, en otro dispositivo
+([COMPLETAR: modelo y versión de Android]), recorriendo 29 pantallas. Informe: «Informe de evaluación de
+accesibilidad – Aplicación Vinilos» ([COMPLETAR: enlace a la wiki o a SharePoint]); video del recorrido:
+<https://www.youtube.com/watch?v=RgzO8l6L2Yw>.
+
+| Categoría | Honor NAA-LX3 (31 pantallas) | Segundo dispositivo (29 pantallas) |
+|---|---|---|
+| Ajuste de texto | 60 | 85 |
+| Contraste del texto | 23 | 42 |
+| Elemento táctil | 7 (falso positivo) | 35 |
+| Contraste de la imagen | 35 | 28 |
+| Texto no expuesto | 10 | 4 |
+| Descripciones de elementos y etiquetas | 25 | sin contar en el consolidado |
+| **Total** | **160** | **194** |
+
+Las dos corridas coinciden en las categorías principales (ajuste de texto, contraste de texto y de imagen,
+texto no expuesto) y en la barra de navegación inferior como foco de contraste de imagen. La diferencia
+relevante es el tamaño táctil:
+
+| # | Pantalla | Elemento | Tipo | Detalle | Severidad | Issue |
+|---|---|---|---|---|---|---|
+| A9 | Varias (según el informe: botones, íconos, navegación y controles de listas) | [COMPLETAR: elementos exactos, a partir de los `reportN.txt` del segundo dispositivo] | Elemento táctil | Áreas táctiles de 40 × 40 dp (mínimo 48 × 48 dp). No aparecieron en el Honor: el resultado depende del dispositivo (densidad de pantalla) o de pantallas no recorridas en la primera corrida | Media | [COMPLETAR] |
+
 ## 7. Buenas prácticas ya presentes
 
 - Las imágenes con significado tienen descripción: portada del álbum (`coverImage`, `albumCover`), imagen del
@@ -132,10 +163,11 @@ En el listado de álbumes el botón flotante «+» (crear álbum) tapa la flecha
 
 ## 8. Resumen
 
-- 31 pantallas analizadas con Accessibility Scanner; 160 sugerencias que se reducen a **8 hallazgos**
-  (4 de severidad media y 4 baja) y 4 grupos de falsos positivos.
+- 31 pantallas analizadas con Accessibility Scanner en el Honor NAA-LX3 y 29 en un segundo dispositivo (revisión
+  complementaria del equipo); 160 sugerencias en el Honor que se reducen a **8 hallazgos** (4 de severidad media y
+  4 baja) y 4 grupos de falsos positivos, más **1 hallazgo** propio del segundo dispositivo (A9, áreas táctiles de 40 dp).
 - Ningún hallazgo de severidad alta: todas las funciones de las HU se pueden alcanzar.
 - Lo más importante para corregir: la flecha sin etiqueta del detalle de coleccionista (A1), el contraste de los
   íconos de la barra inferior (A2, presente en todas las pantallas) y la asociación de etiquetas con los campos
   del formulario de tracks (A4).
-- Pendiente: prueba con TalkBack (sección 4) y prueba con fuente grande para confirmar A7.
+- Pendiente (deuda técnica): prueba con TalkBack (sección 4) y prueba con fuente grande para confirmar A7.
