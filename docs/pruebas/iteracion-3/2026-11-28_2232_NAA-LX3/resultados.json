@@ -1,0 +1,1224 @@
+{
+  "resumen": {
+    "fecha": "28 de noviembre de 2026 a las 10:32 p. m.",
+    "dispositivo": {
+      "id": "AXSTBB6319102955",
+      "modelo": "NAA-LX3",
+      "android": "15",
+      "api": "35",
+      "tipo": "Dispositivo físico"
+    },
+    "rama": "test/estrategia-v4",
+    "commit": "c69285e",
+    "cambiosSinConfirmar": true,
+    "apk": "remoteDebug",
+    "total": 23,
+    "pasaron": 23,
+    "fallaron": 0,
+    "noEjecutados": 0,
+    "duracionTotalSeg": 867.3,
+    "codigoSalidaKraken": 0,
+    "inicioMs": 1795923124640,
+    "videosUrl": "https://uniandes-my.sharepoint.com/:f:/r/personal/dp_cardozo_uniandes_edu_co/Documents/Attachments/Mobiles_evidencias_pruebas/evudencias_project/iteracion-3/2026-11-28_2232_NAA-LX3?d=w3254428715e94909bc7e4a9bb51a1600&csf=1&web=1&e=5g4hWA"
+  },
+  "escenarios": [
+    {
+      "archivo": "hu01_ca01_1_ver_listado.feature",
+      "hu": "HU01",
+      "titulo": "HU01 Consultar catálogo de álbumes",
+      "nombre": "CA01.1 Ver el listado de álbumes",
+      "estado": "pasó",
+      "duracion": 21041000000,
+      "pasos": [
+        {
+          "texto": "Given abro la aplicación",
+          "estado": "passed",
+          "duracion": 1426000000,
+          "error": ""
+        },
+        {
+          "texto": "When espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 2518000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo al menos un álbum con nombre y artista",
+          "estado": "passed",
+          "duracion": 1800000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU01/hu01_ca01_1_ver_listado.mp4",
+      "captura": "capturas/HU01/hu01_ca01_1_ver_listado.png"
+    },
+    {
+      "archivo": "hu01_ca01_2_ir_al_detalle.feature",
+      "hu": "HU01",
+      "titulo": "HU01 Consultar catálogo de álbumes",
+      "nombre": "CA01.2 Ir al detalle de un álbum",
+      "estado": "pasó",
+      "duracion": 22062000000,
+      "pasos": [
+        {
+          "texto": "Given abro la aplicación",
+          "estado": "passed",
+          "duracion": 1524000000,
+          "error": ""
+        },
+        {
+          "texto": "When espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 2845000000,
+          "error": ""
+        },
+        {
+          "texto": "And toco el primer álbum de la lista",
+          "estado": "passed",
+          "duracion": 1173000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo el detalle del álbum que toqué",
+          "estado": "passed",
+          "duracion": 1164000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU01/hu01_ca01_2_ir_al_detalle.mp4",
+      "captura": "capturas/HU01/hu01_ca01_2_ir_al_detalle.png"
+    },
+    {
+      "archivo": "hu02_ca02_1_informacion.feature",
+      "hu": "HU02",
+      "titulo": "HU02 Consultar la información detallada de un álbum",
+      "nombre": "CA02.1 Ver la información del álbum",
+      "estado": "pasó",
+      "duracion": 24067000000,
+      "pasos": [
+        {
+          "texto": "Given abro la aplicación",
+          "estado": "passed",
+          "duracion": 1471000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 2473000000,
+          "error": ""
+        },
+        {
+          "texto": "When toco el primer álbum de la lista",
+          "estado": "passed",
+          "duracion": 1189000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo el detalle del álbum que toqué",
+          "estado": "passed",
+          "duracion": 1137000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el año de lanzamiento con cuatro dígitos",
+          "estado": "passed",
+          "duracion": 781000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el género y el sello discográfico",
+          "estado": "passed",
+          "duracion": 835000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo la descripción del álbum",
+          "estado": "passed",
+          "duracion": 767000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU02/hu02_ca02_1_informacion.mp4",
+      "captura": "capturas/HU02/hu02_ca02_1_informacion.png"
+    },
+    {
+      "archivo": "hu02_ca02_2_tracks.feature",
+      "hu": "HU02",
+      "titulo": "HU02 Consultar la información detallada de un álbum",
+      "nombre": "CA02.2 Ver los tracks del álbum",
+      "estado": "pasó",
+      "duracion": 23084000000,
+      "pasos": [
+        {
+          "texto": "Given abro la aplicación",
+          "estado": "passed",
+          "duracion": 1428000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 2549000000,
+          "error": ""
+        },
+        {
+          "texto": "When toco el primer álbum de la lista",
+          "estado": "passed",
+          "duracion": 1183000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo el detalle del álbum que toqué",
+          "estado": "passed",
+          "duracion": 1157000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo la sección \"Tracks\" con nombre y duración de cada track",
+          "estado": "passed",
+          "duracion": 1355000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU02/hu02_ca02_2_tracks.mp4",
+      "captura": "capturas/HU02/hu02_ca02_2_tracks.png"
+    },
+    {
+      "archivo": "hu02_ca02_3_comentarios.feature",
+      "hu": "HU02",
+      "titulo": "HU02 Consultar la información detallada de un álbum",
+      "nombre": "CA02.3 Ver los comentarios del álbum",
+      "estado": "pasó",
+      "duracion": 28444000000,
+      "pasos": [
+        {
+          "texto": "Given abro la aplicación",
+          "estado": "passed",
+          "duracion": 1506000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 2044000000,
+          "error": ""
+        },
+        {
+          "texto": "When toco el primer álbum de la lista",
+          "estado": "passed",
+          "duracion": 1747000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo el detalle del álbum que toqué",
+          "estado": "passed",
+          "duracion": 1093000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo la sección \"Comentarios\" con estrellas y texto de cada comentario",
+          "estado": "passed",
+          "duracion": 6551000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU02/hu02_ca02_3_comentarios.mp4",
+      "captura": "capturas/HU02/hu02_ca02_3_comentarios.png"
+    },
+    {
+      "archivo": "hu02_ca02_5_volver.feature",
+      "hu": "HU02",
+      "titulo": "HU02 Consultar la información detallada de un álbum",
+      "nombre": "CA02.5 Volver al listado con la flecha",
+      "estado": "pasó",
+      "duracion": 24125000000,
+      "pasos": [
+        {
+          "texto": "Given abro la aplicación",
+          "estado": "passed",
+          "duracion": 1492000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 2520000000,
+          "error": ""
+        },
+        {
+          "texto": "And toco el primer álbum de la lista",
+          "estado": "passed",
+          "duracion": 1727000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el detalle del álbum que toqué",
+          "estado": "passed",
+          "duracion": 1098000000,
+          "error": ""
+        },
+        {
+          "texto": "When toco la flecha de volver",
+          "estado": "passed",
+          "duracion": 1043000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo el listado de álbumes",
+          "estado": "passed",
+          "duracion": 801000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU02/hu02_ca02_5_volver.mp4",
+      "captura": "capturas/HU02/hu02_ca02_5_volver.png"
+    },
+    {
+      "archivo": "hu05_ca05_1_ver_listado.feature",
+      "hu": "HU05",
+      "titulo": "HU05 Consultar el listado de coleccionistas",
+      "nombre": "CA05.1 Ver el listado de coleccionistas",
+      "estado": "pasó",
+      "duracion": 23301000000,
+      "pasos": [
+        {
+          "texto": "Given abro la aplicación",
+          "estado": "passed",
+          "duracion": 1998000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 2648000000,
+          "error": ""
+        },
+        {
+          "texto": "When voy a la sección de coleccionistas",
+          "estado": "passed",
+          "duracion": 1698000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de coleccionistas",
+          "estado": "passed",
+          "duracion": 786000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo al menos un coleccionista con nombre y resumen de su colección",
+          "estado": "passed",
+          "duracion": 740000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU05/hu05_ca05_1_ver_listado.mp4",
+      "captura": "capturas/HU05/hu05_ca05_1_ver_listado.png"
+    },
+    {
+      "archivo": "hu05_ca05_2_ir_al_detalle.feature",
+      "hu": "HU05",
+      "titulo": "HU05 Consultar el listado de coleccionistas",
+      "nombre": "CA05.2 Ir al detalle de un coleccionista",
+      "estado": "pasó",
+      "duracion": 23816000000,
+      "pasos": [
+        {
+          "texto": "Given abro la aplicación",
+          "estado": "passed",
+          "duracion": 1721000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 2442000000,
+          "error": ""
+        },
+        {
+          "texto": "And voy a la sección de coleccionistas",
+          "estado": "passed",
+          "duracion": 1127000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de coleccionistas",
+          "estado": "passed",
+          "duracion": 1004000000,
+          "error": ""
+        },
+        {
+          "texto": "When toco el primer coleccionista de la lista",
+          "estado": "passed",
+          "duracion": 1124000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo el detalle del coleccionista que toqué",
+          "estado": "passed",
+          "duracion": 1011000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU05/hu05_ca05_2_ir_al_detalle.mp4",
+      "captura": "capturas/HU05/hu05_ca05_2_ir_al_detalle.png"
+    },
+    {
+      "archivo": "hu06_ca06_1_informacion.feature",
+      "hu": "HU06",
+      "titulo": "HU06 Consultar la información detallada de un coleccionista",
+      "nombre": "CA06.1 Ver la información del coleccionista",
+      "estado": "pasó",
+      "duracion": 25342000000,
+      "pasos": [
+        {
+          "texto": "Given abro la aplicación",
+          "estado": "passed",
+          "duracion": 1377000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 2450000000,
+          "error": ""
+        },
+        {
+          "texto": "And voy a la sección de coleccionistas",
+          "estado": "passed",
+          "duracion": 1121000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de coleccionistas",
+          "estado": "passed",
+          "duracion": 1070000000,
+          "error": ""
+        },
+        {
+          "texto": "When toco el primer coleccionista de la lista",
+          "estado": "passed",
+          "duracion": 1125000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo el detalle del coleccionista que toqué",
+          "estado": "passed",
+          "duracion": 1005000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el identificador del coleccionista",
+          "estado": "passed",
+          "duracion": 674000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo las pestañas \"Álbumes\", \"Artistas\" y \"Notas\"",
+          "estado": "passed",
+          "duracion": 1112000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU06/hu06_ca06_1_informacion.mp4",
+      "captura": "capturas/HU06/hu06_ca06_1_informacion.png"
+    },
+    {
+      "archivo": "hu06_ca06_2_pestanas.feature",
+      "hu": "HU06",
+      "titulo": "HU06 Consultar la información detallada de un coleccionista",
+      "nombre": "CA06.2 Cambiar entre álbumes, artistas y notas",
+      "estado": "pasó",
+      "duracion": 27028000000,
+      "pasos": [
+        {
+          "texto": "Given abro la aplicación",
+          "estado": "passed",
+          "duracion": 1397000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 2507000000,
+          "error": ""
+        },
+        {
+          "texto": "And voy a la sección de coleccionistas",
+          "estado": "passed",
+          "duracion": 1497000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de coleccionistas",
+          "estado": "passed",
+          "duracion": 1027000000,
+          "error": ""
+        },
+        {
+          "texto": "And toco el primer coleccionista de la lista",
+          "estado": "passed",
+          "duracion": 1131000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el detalle del coleccionista que toqué",
+          "estado": "passed",
+          "duracion": 976000000,
+          "error": ""
+        },
+        {
+          "texto": "When abro la pestaña \"Artistas\"",
+          "estado": "passed",
+          "duracion": 942000000,
+          "error": ""
+        },
+        {
+          "texto": "Then la pestaña \"Artistas\" queda seleccionada",
+          "estado": "passed",
+          "duracion": 651000000,
+          "error": ""
+        },
+        {
+          "texto": "When abro la pestaña \"Notas\"",
+          "estado": "passed",
+          "duracion": 935000000,
+          "error": ""
+        },
+        {
+          "texto": "Then la pestaña \"Notas\" queda seleccionada",
+          "estado": "passed",
+          "duracion": 630000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU06/hu06_ca06_2_pestanas.mp4",
+      "captura": "capturas/HU06/hu06_ca06_2_pestanas.png"
+    },
+    {
+      "archivo": "hu07_ca07_1_crear_album.feature",
+      "hu": "HU07",
+      "titulo": "HU07 Crear un álbum",
+      "nombre": "CA07.1 El coleccionista crea un álbum",
+      "estado": "pasó",
+      "duracion": 84985000000,
+      "pasos": [
+        {
+          "texto": "Given entro a la aplicación como coleccionista",
+          "estado": "passed",
+          "duracion": 5841000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 724000000,
+          "error": ""
+        },
+        {
+          "texto": "When toco el botón de crear álbum",
+          "estado": "passed",
+          "duracion": 2093000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el formulario de crear álbum",
+          "estado": "passed",
+          "duracion": 644000000,
+          "error": ""
+        },
+        {
+          "texto": "And lleno el formulario de crear álbum con datos válidos",
+          "estado": "passed",
+          "duracion": 29827000000,
+          "error": ""
+        },
+        {
+          "texto": "And dejo desactivada la opción de agregar a mi colección",
+          "estado": "passed",
+          "duracion": 20147000000,
+          "error": ""
+        },
+        {
+          "texto": "And toco el botón de guardar álbum",
+          "estado": "passed",
+          "duracion": 3552000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo el listado de álbumes",
+          "estado": "passed",
+          "duracion": 827000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo en el listado el álbum que creé",
+          "estado": "passed",
+          "duracion": 7391000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU07/hu07_ca07_1_crear_album.mp4",
+      "captura": "capturas/HU07/hu07_ca07_1_crear_album.png"
+    },
+    {
+      "archivo": "hu07_ca07_2_nombre_invalido.feature",
+      "hu": "HU07",
+      "titulo": "HU07 Crear un álbum",
+      "nombre": "CA07.2 No se crea un álbum con el formulario vacío",
+      "estado": "pasó",
+      "duracion": 30367000000,
+      "pasos": [
+        {
+          "texto": "Given entro a la aplicación como coleccionista",
+          "estado": "passed",
+          "duracion": 3180000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 3332000000,
+          "error": ""
+        },
+        {
+          "texto": "When toco el botón de crear álbum",
+          "estado": "passed",
+          "duracion": 1086000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el formulario de crear álbum",
+          "estado": "passed",
+          "duracion": 1053000000,
+          "error": ""
+        },
+        {
+          "texto": "And toco el botón de guardar álbum",
+          "estado": "passed",
+          "duracion": 5595000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo el error del formulario de álbum \"El nombre debe tener al menos 3 caracteres.\"",
+          "estado": "passed",
+          "duracion": 687000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU07/hu07_ca07_2_nombre_invalido.mp4",
+      "captura": "capturas/HU07/hu07_ca07_2_nombre_invalido.png"
+    },
+    {
+      "archivo": "hu07_ca07_3_portada_invalida.feature",
+      "hu": "HU07",
+      "titulo": "HU07 Crear un álbum",
+      "nombre": "CA07.3 No se crea un álbum con una portada que no es URL",
+      "estado": "pasó",
+      "duracion": 36011000000,
+      "pasos": [
+        {
+          "texto": "Given entro a la aplicación como coleccionista",
+          "estado": "passed",
+          "duracion": 6237000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 744000000,
+          "error": ""
+        },
+        {
+          "texto": "When toco el botón de crear álbum",
+          "estado": "passed",
+          "duracion": 1083000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el formulario de crear álbum",
+          "estado": "passed",
+          "duracion": 1058000000,
+          "error": ""
+        },
+        {
+          "texto": "And escribo el nombre del álbum \"Album de prueba\"",
+          "estado": "passed",
+          "duracion": 2423000000,
+          "error": ""
+        },
+        {
+          "texto": "And escribo la portada \"portada-sin-url\"",
+          "estado": "passed",
+          "duracion": 2650000000,
+          "error": ""
+        },
+        {
+          "texto": "And toco el botón de guardar álbum",
+          "estado": "passed",
+          "duracion": 5717000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo el error del formulario de álbum \"Ingresa una URL válida (http o https).\"",
+          "estado": "passed",
+          "duracion": 668000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU07/hu07_ca07_3_portada_invalida.mp4",
+      "captura": "capturas/HU07/hu07_ca07_3_portada_invalida.png"
+    },
+    {
+      "archivo": "hu07_ca07_4_visitante.feature",
+      "hu": "HU07",
+      "titulo": "HU07 Crear un álbum",
+      "nombre": "CA07.4 El visitante no puede crear álbumes",
+      "estado": "pasó",
+      "duracion": 20055000000,
+      "pasos": [
+        {
+          "texto": "Given entro a la aplicación como visitante",
+          "estado": "passed",
+          "duracion": 1421000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 2522000000,
+          "error": ""
+        },
+        {
+          "texto": "Then no veo el elemento \"createAlbumButton\"",
+          "estado": "passed",
+          "duracion": 733000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU07/hu07_ca07_4_visitante.mp4",
+      "captura": "capturas/HU07/hu07_ca07_4_visitante.png"
+    },
+    {
+      "archivo": "hu08_ca08_2_formato_duracion.feature",
+      "hu": "HU08",
+      "titulo": "HU08 Asociar tracks a un álbum",
+      "nombre": "CA08.2 No se agrega un track con la duración en otro formato",
+      "estado": "pasó",
+      "duracion": 36080000000,
+      "pasos": [
+        {
+          "texto": "Given entro a la aplicación como coleccionista",
+          "estado": "passed",
+          "duracion": 5573000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 826000000,
+          "error": ""
+        },
+        {
+          "texto": "And toco el primer álbum de la lista",
+          "estado": "passed",
+          "duracion": 1167000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el detalle del álbum que toqué",
+          "estado": "passed",
+          "duracion": 1136000000,
+          "error": ""
+        },
+        {
+          "texto": "When escribo el track \"Track de prueba\" con duración \"345\"",
+          "estado": "passed",
+          "duracion": 10323000000,
+          "error": ""
+        },
+        {
+          "texto": "And toco el botón de agregar track",
+          "estado": "passed",
+          "duracion": 913000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo el error de track \"La duración debe tener el formato m:ss, por ejemplo 5:05.\"",
+          "estado": "passed",
+          "duracion": 692000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU08/hu08_ca08_2_formato_duracion.mp4",
+      "captura": "capturas/HU08/hu08_ca08_2_formato_duracion.png"
+    },
+    {
+      "archivo": "hu08_ca08_3_duracion_corta.feature",
+      "hu": "HU08",
+      "titulo": "HU08 Asociar tracks a un álbum",
+      "nombre": "CA08.3 No se agrega un track de menos de un minuto",
+      "estado": "pasó",
+      "duracion": 35117000000,
+      "pasos": [
+        {
+          "texto": "Given entro a la aplicación como coleccionista",
+          "estado": "passed",
+          "duracion": 5320000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 739000000,
+          "error": ""
+        },
+        {
+          "texto": "And toco el primer álbum de la lista",
+          "estado": "passed",
+          "duracion": 1136000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el detalle del álbum que toqué",
+          "estado": "passed",
+          "duracion": 1146000000,
+          "error": ""
+        },
+        {
+          "texto": "When escribo el track \"Track de prueba\" con duración \"0:30\"",
+          "estado": "passed",
+          "duracion": 9719000000,
+          "error": ""
+        },
+        {
+          "texto": "And toco el botón de agregar track",
+          "estado": "passed",
+          "duracion": 916000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo el error de track \"La duración mínima es 1 minuto (1:00).\"",
+          "estado": "passed",
+          "duracion": 664000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU08/hu08_ca08_3_duracion_corta.mp4",
+      "captura": "capturas/HU08/hu08_ca08_3_duracion_corta.png"
+    },
+    {
+      "archivo": "hu08_ca08_4_visitante.feature",
+      "hu": "HU08",
+      "titulo": "HU08 Asociar tracks a un álbum",
+      "nombre": "CA08.4 El visitante no puede agregar tracks",
+      "estado": "pasó",
+      "duracion": 51910000000,
+      "pasos": [
+        {
+          "texto": "Given entro a la aplicación como visitante",
+          "estado": "passed",
+          "duracion": 1511000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 2389000000,
+          "error": ""
+        },
+        {
+          "texto": "And toco el primer álbum de la lista",
+          "estado": "passed",
+          "duracion": 1634000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el detalle del álbum que toqué",
+          "estado": "passed",
+          "duracion": 1121000000,
+          "error": ""
+        },
+        {
+          "texto": "Then no veo el formulario para agregar tracks",
+          "estado": "passed",
+          "duracion": 29365000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU08/hu08_ca08_4_visitante.mp4",
+      "captura": "capturas/HU08/hu08_ca08_4_visitante.png"
+    },
+    {
+      "archivo": "hu09_ca09_1_publicar.feature",
+      "hu": "HU09",
+      "titulo": "HU09 Publicar un comentario sobre un álbum",
+      "nombre": "CA09.1 El coleccionista publica un comentario",
+      "estado": "pasó",
+      "duracion": 44050000000,
+      "pasos": [
+        {
+          "texto": "Given entro a la aplicación como coleccionista",
+          "estado": "passed",
+          "duracion": 5114000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 1829000000,
+          "error": ""
+        },
+        {
+          "texto": "And toco el primer álbum de la lista",
+          "estado": "passed",
+          "duracion": 1191000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el detalle del álbum que toqué",
+          "estado": "passed",
+          "duracion": 1137000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el formulario para comentar a mi nombre",
+          "estado": "passed",
+          "duracion": 13452000000,
+          "error": ""
+        },
+        {
+          "texto": "When escribo un comentario nuevo",
+          "estado": "passed",
+          "duracion": 2407000000,
+          "error": ""
+        },
+        {
+          "texto": "And toco el botón de publicar comentario",
+          "estado": "passed",
+          "duracion": 1639000000,
+          "error": ""
+        },
+        {
+          "texto": "Then el contador del comentario marca \"0 / 600\"",
+          "estado": "passed",
+          "duracion": 907000000,
+          "error": ""
+        },
+        {
+          "texto": "And no veo el elemento \"commentErrorText\"",
+          "estado": "passed",
+          "duracion": 701000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU09/hu09_ca09_1_publicar.mp4",
+      "captura": "capturas/HU09/hu09_ca09_1_publicar.png"
+    },
+    {
+      "archivo": "hu09_ca09_2_descripcion_vacia.feature",
+      "hu": "HU09",
+      "titulo": "HU09 Publicar un comentario sobre un álbum",
+      "nombre": "CA09.2 No se publica un comentario sin descripción",
+      "estado": "pasó",
+      "duracion": 40395000000,
+      "pasos": [
+        {
+          "texto": "Given entro a la aplicación como coleccionista",
+          "estado": "passed",
+          "duracion": 3552000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 2277000000,
+          "error": ""
+        },
+        {
+          "texto": "And toco el primer álbum de la lista",
+          "estado": "passed",
+          "duracion": 1207000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el detalle del álbum que toqué",
+          "estado": "passed",
+          "duracion": 1229000000,
+          "error": ""
+        },
+        {
+          "texto": "When toco el botón de publicar comentario",
+          "estado": "passed",
+          "duracion": 15803000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo el error de comentario \"Escribe la descripción del comentario.\"",
+          "estado": "passed",
+          "duracion": 699000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU09/hu09_ca09_2_descripcion_vacia.mp4",
+      "captura": "capturas/HU09/hu09_ca09_2_descripcion_vacia.png"
+    },
+    {
+      "archivo": "hu09_ca09_3_visitante.feature",
+      "hu": "HU09",
+      "titulo": "HU09 Publicar un comentario sobre un álbum",
+      "nombre": "CA09.3 El visitante no puede comentar",
+      "estado": "pasó",
+      "duracion": 54288000000,
+      "pasos": [
+        {
+          "texto": "Given entro a la aplicación como visitante",
+          "estado": "passed",
+          "duracion": 1506000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 2642000000,
+          "error": ""
+        },
+        {
+          "texto": "When toco el primer álbum de la lista",
+          "estado": "passed",
+          "duracion": 1185000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo el detalle del álbum que toqué",
+          "estado": "passed",
+          "duracion": 1169000000,
+          "error": ""
+        },
+        {
+          "texto": "And no veo el formulario para comentar",
+          "estado": "passed",
+          "duracion": 31966000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU09/hu09_ca09_3_visitante.mp4",
+      "captura": "capturas/HU09/hu09_ca09_3_visitante.png"
+    },
+    {
+      "archivo": "hu09_ca09_4_cancelar.feature",
+      "hu": "HU09",
+      "titulo": "HU09 Publicar un comentario sobre un álbum",
+      "nombre": "CA09.4 Cancelar limpia el formulario",
+      "estado": "pasó",
+      "duracion": 43380000000,
+      "pasos": [
+        {
+          "texto": "Given entro a la aplicación como coleccionista",
+          "estado": "passed",
+          "duracion": 3249000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 2605000000,
+          "error": ""
+        },
+        {
+          "texto": "And toco el primer álbum de la lista",
+          "estado": "passed",
+          "duracion": 1265000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el detalle del álbum que toqué",
+          "estado": "passed",
+          "duracion": 1158000000,
+          "error": ""
+        },
+        {
+          "texto": "When escribo un comentario nuevo",
+          "estado": "passed",
+          "duracion": 16929000000,
+          "error": ""
+        },
+        {
+          "texto": "Then el contador del comentario ya no está en cero",
+          "estado": "passed",
+          "duracion": 726000000,
+          "error": ""
+        },
+        {
+          "texto": "When toco el botón de cancelar comentario",
+          "estado": "passed",
+          "duracion": 883000000,
+          "error": ""
+        },
+        {
+          "texto": "Then el contador del comentario marca \"0 / 600\"",
+          "estado": "passed",
+          "duracion": 926000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU09/hu09_ca09_4_cancelar.mp4",
+      "captura": "capturas/HU09/hu09_ca09_4_cancelar.png"
+    },
+    {
+      "archivo": "hu11_ca11_2_precio_invalido.feature",
+      "hu": "HU11",
+      "titulo": "HU11 Agregar un álbum a la colección del coleccionista",
+      "nombre": "CA11.2 No se agrega a la colección con precio cero",
+      "estado": "pasó",
+      "duracion": 80551000000,
+      "pasos": [
+        {
+          "texto": "Given entro a la aplicación como coleccionista",
+          "estado": "passed",
+          "duracion": 6184000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 743000000,
+          "error": ""
+        },
+        {
+          "texto": "When toco el botón de crear álbum",
+          "estado": "passed",
+          "duracion": 1161000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el formulario de crear álbum",
+          "estado": "passed",
+          "duracion": 1071000000,
+          "error": ""
+        },
+        {
+          "texto": "And lleno el formulario de crear álbum con datos válidos",
+          "estado": "passed",
+          "duracion": 30361000000,
+          "error": ""
+        },
+        {
+          "texto": "And activo la opción de agregar a mi colección",
+          "estado": "passed",
+          "duracion": 4400000000,
+          "error": ""
+        },
+        {
+          "texto": "And escribo el precio \"0\"",
+          "estado": "passed",
+          "duracion": 2792000000,
+          "error": ""
+        },
+        {
+          "texto": "And selecciono el estado \"Active\"",
+          "estado": "passed",
+          "duracion": 9970000000,
+          "error": ""
+        },
+        {
+          "texto": "And toco el botón de guardar álbum",
+          "estado": "passed",
+          "duracion": 7642000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo el error del formulario de álbum \"Ingresa un precio entero mayor que 0.\"",
+          "estado": "passed",
+          "duracion": 690000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU11/hu11_ca11_2_precio_invalido.mp4",
+      "captura": "capturas/HU11/hu11_ca11_2_precio_invalido.png"
+    },
+    {
+      "archivo": "hu11_ca11_3_campos_ocultos.feature",
+      "hu": "HU11",
+      "titulo": "HU11 Agregar un álbum a la colección del coleccionista",
+      "nombre": "CA11.3 Precio y estado solo se piden con la opción activa",
+      "estado": "pasó",
+      "duracion": 67765000000,
+      "pasos": [
+        {
+          "texto": "Given entro a la aplicación como coleccionista",
+          "estado": "passed",
+          "duracion": 3238000000,
+          "error": ""
+        },
+        {
+          "texto": "And espero a que cargue el listado de álbumes",
+          "estado": "passed",
+          "duracion": 2666000000,
+          "error": ""
+        },
+        {
+          "texto": "When toco el botón de crear álbum",
+          "estado": "passed",
+          "duracion": 2045000000,
+          "error": ""
+        },
+        {
+          "texto": "And veo el formulario de crear álbum",
+          "estado": "passed",
+          "duracion": 597000000,
+          "error": ""
+        },
+        {
+          "texto": "And dejo desactivada la opción de agregar a mi colección",
+          "estado": "passed",
+          "duracion": 19845000000,
+          "error": ""
+        },
+        {
+          "texto": "When activo la opción de agregar a mi colección",
+          "estado": "passed",
+          "duracion": 6032000000,
+          "error": ""
+        },
+        {
+          "texto": "Then veo el campo de precio y estado",
+          "estado": "passed",
+          "duracion": 767000000,
+          "error": ""
+        },
+        {
+          "texto": "When dejo desactivada la opción de agregar a mi colección",
+          "estado": "passed",
+          "duracion": 16602000000,
+          "error": ""
+        }
+      ],
+      "video": "videos/HU11/hu11_ca11_3_campos_ocultos.mp4",
+      "captura": "capturas/HU11/hu11_ca11_3_campos_ocultos.png"
+    }
+  ],
+  "apartados": [
+    {
+      "archivo": "pendientes/hu08_tracks_no_muestra_todos_bug.feature.txt",
+      "nombre": "CA08.1 El coleccionista agrega un track a un álbum",
+      "motivo": "Defecto conocido (issue #__, misma causa que el de HU11): la app confirma «Track agregado», pero la lista de tracks del detalle no muestra todos los elementos (el álbum 100 tiene 7 tracks en el backend y la app muestra 4). Este escenario falla mientras exista el defecto; cuando se corrija, vuelve a features/. Escribe en el backend: cada corrida agrega un track «Track E2E <número>» al primer álbum."
+    },
+    {
+      "archivo": "pendientes/hu09_comentario_no_aparece_bug.feature.txt",
+      "nombre": "CA09.1b El comentario publicado aparece en la lista",
+      "motivo": "DEFECTO CONOCIDO (issue #86: https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/86): la app muestra «Comentario publicado» pero el comentario nuevo no se ve en la lista del detalle del álbum. Detectado por este escenario el 15/11/2026 en Honor NAA-LX3 (Android 15) y confirmado manualmente. Este escenario FALLA mientras el defecto exista; por eso está en pendientes/ (.txt). Al corregirse, moverlo a features/ como .feature: queda como prueba de regresión."
+    },
+    {
+      "archivo": "pendientes/hu09_teclado_bug.feature.txt",
+      "nombre": "CA09.5 La caja de comentario sigue visible con el teclado abierto",
+      "motivo": "DEFECTO CONOCIDO (issue #87: https://github.com/jpmendeza2401/MISW-Software-aplicaciones-moviles/issues/87): en dispositivo físico, al abrir el teclado el formulario queda reducido a una franja y la caja de texto deja de verse. Este escenario FALLA mientras el defecto exista; por eso está en pendientes/ (.txt) y no se ejecuta con la suite. Activarlo (mover a features/ como .feature) cuando el defecto se corrija, para que quede como prueba de regresión. Requiere agregar el paso «toco la caja de descripción del comentario» (clic sin cerrar teclado)."
+    },
+    {
+      "archivo": "pendientes/hu11_coleccion_no_muestra_album_bug.feature.txt",
+      "nombre": "CA11.1 El coleccionista crea un álbum y lo agrega a su colección",
+      "motivo": "Defecto conocido (issue #__): la app confirma «Álbum creado», pero el álbum no aparece en la pestaña Álbumes del coleccionista con el precio registrado. Este escenario falla mientras exista el defecto; cuando se corrija, vuelve a features/ como prueba de regresión. Escribe en el backend: crea un álbum y lo asocia al coleccionista de prueba con un precio único por corrida, que es lo que se busca después en su detalle."
+    }
+  ]
+}
