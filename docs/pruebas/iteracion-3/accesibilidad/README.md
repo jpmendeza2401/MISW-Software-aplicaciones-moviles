@@ -7,6 +7,7 @@
 | Herramientas | Accessibility Scanner (Google), TalkBack, Android Lint, revisión de layouts |
 | Fecha | 2026-11-28 |
 | Responsable | Diana Cardozo |
+| Evidencias en SharePoint | [carpeta de accesibilidad](https://uniandes-my.sharepoint.com/:f:/r/personal/dp_cardozo_uniandes_edu_co/Documents/Attachments/Mobiles_evidencias_pruebas/evudencias_project/iteracion-3/accesibilidad?d=w7cf79978428847deb60603e9ebb857aa&csf=1&web=1&e=ZLsa4c) |
 
 ## 1. Qué se revisa
 
@@ -131,7 +132,7 @@ En el listado de álbumes el botón flotante «+» (crear álbum) tapa la flecha
 
 El equipo hizo una segunda revisión con Accessibility Scanner el mismo día, en otro dispositivo
 ([COMPLETAR: modelo y versión de Android]), recorriendo 29 pantallas. Informe: «Informe de evaluación de
-accesibilidad – Aplicación Vinilos» ([COMPLETAR: enlace a la wiki o a SharePoint]); video del recorrido:
+accesibilidad – Aplicación Vinilos» ([carpeta de accesibilidad en SharePoint](https://uniandes-my.sharepoint.com/:f:/r/personal/dp_cardozo_uniandes_edu_co/Documents/Attachments/Mobiles_evidencias_pruebas/evudencias_project/iteracion-3/accesibilidad?d=w7cf79978428847deb60603e9ebb857aa&csf=1&web=1&e=ZLsa4c)); video del recorrido:
 <https://www.youtube.com/watch?v=RgzO8l6L2Yw>.
 
 | Categoría | Honor NAA-LX3 (31 pantallas) | Segundo dispositivo (29 pantallas) |

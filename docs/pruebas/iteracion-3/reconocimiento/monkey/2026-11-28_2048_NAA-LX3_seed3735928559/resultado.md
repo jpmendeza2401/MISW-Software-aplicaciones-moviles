@@ -32,4 +32,4 @@ cambio de Activity 5 % · rotación 5 % · otras teclas 5 % · teclas del sistem
 ./reconocimiento/monkey/monkey.sh 3735928559 2000
 ```
 
-Video de la corrida: [COMPLETAR: enlace a la carpeta de SharePoint]
+Video de la corrida: [carpeta de reconocimiento en SharePoint](https://uniandes-my.sharepoint.com/:f:/r/personal/dp_cardozo_uniandes_edu_co/Documents/Attachments/Mobiles_evidencias_pruebas/evudencias_project/iteracion-3/reconocimiento?d=wd0b6b5e7f97549adb6f9f9b293537059&csf=1&web=1&e=OfYqnT)
