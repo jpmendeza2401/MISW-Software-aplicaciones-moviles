@@ -1,0 +1,3019 @@
+  bash arg: -p
+  bash arg: com.example.aplicacionvinilos
+  bash arg: -s
+  bash arg: 4055968573
+  bash arg: --throttle
+  bash arg: 300
+  bash arg: --pct-touch
+  bash arg: 45
+  bash arg: --pct-motion
+  bash arg: 20
+  bash arg: --pct-nav
+  bash arg: 10
+  bash arg: --pct-majornav
+  bash arg: 10
+  bash arg: --pct-appswitch
+  bash arg: 5
+  bash arg: --pct-rotation
+  bash arg: 5
+  bash arg: --pct-anyevent
+  bash arg: 5
+  bash arg: --pct-syskeys
+  bash arg: 0
+  bash arg: -v
+  bash arg: -v
+  bash arg: 2000
+args: [-p, com.example.aplicacionvinilos, -s, 4055968573, --throttle, 300, --pct-touch, 45, --pct-motion, 20, --pct-nav, 10, --pct-majornav, 10, --pct-appswitch, 5, --pct-rotation, 5, --pct-anyevent, 5, --pct-syskeys, 0, -v, -v, 2000]
+ arg: "-p"
+ arg: "com.example.aplicacionvinilos"
+ arg: "-s"
+ arg: "4055968573"
+ arg: "--throttle"
+ arg: "300"
+ arg: "--pct-touch"
+ arg: "45"
+ arg: "--pct-motion"
+ arg: "20"
+ arg: "--pct-nav"
+ arg: "10"
+ arg: "--pct-majornav"
+ arg: "10"
+ arg: "--pct-appswitch"
+ arg: "5"
+ arg: "--pct-rotation"
+ arg: "5"
+ arg: "--pct-anyevent"
+ arg: "5"
+ arg: "--pct-syskeys"
+ arg: "0"
+ arg: "-v"
+ arg: "-v"
+ arg: "2000"
+data="com.example.aplicacionvinilos"
+data="4055968573"
+arg="--throttle" mCurArgData="null" mNextArg=5 argwas="--throttle" nextarg="300"
+data="300"
+arg="--pct-touch" mCurArgData="null" mNextArg=7 argwas="--pct-touch" nextarg="45"
+data="45"
+arg="--pct-motion" mCurArgData="null" mNextArg=9 argwas="--pct-motion" nextarg="20"
+data="20"
+arg="--pct-nav" mCurArgData="null" mNextArg=11 argwas="--pct-nav" nextarg="10"
+data="10"
+arg="--pct-majornav" mCurArgData="null" mNextArg=13 argwas="--pct-majornav" nextarg="10"
+data="10"
+arg="--pct-appswitch" mCurArgData="null" mNextArg=15 argwas="--pct-appswitch" nextarg="5"
+data="5"
+arg="--pct-rotation" mCurArgData="null" mNextArg=17 argwas="--pct-rotation" nextarg="5"
+data="5"
+arg="--pct-anyevent" mCurArgData="null" mNextArg=19 argwas="--pct-anyevent" nextarg="5"
+data="5"
+arg="--pct-syskeys" mCurArgData="null" mNextArg=21 argwas="--pct-syskeys" nextarg="0"
+data="0"
+:Monkey: seed=4055968573 count=2000
+:AllowPackage: com.example.aplicacionvinilos
+:IncludeCategory: android.intent.category.LAUNCHER
+:IncludeCategory: android.intent.category.MONKEY
+// Selecting main activities from category android.intent.category.LAUNCHER
+//   + Using main activity com.example.aplicacionvinilos.ui.LoginActivity (from package com.example.aplicacionvinilos)
+//   + Using main activity leakcanary.internal.activity.LeakLauncherActivity (from package com.example.aplicacionvinilos)
+// Selecting main activities from category android.intent.category.MONKEY
+// Seeded: 4055968573
+// Event percentages:
+//   0: 45.0%
+//   1: 20.0%
+//   2: 0.0%
+//   3: 0.0%
+//   4: 5.0%
+//   5: -0.0%
+//   6: 10.0%
+//   7: 10.0%
+//   8: -0.0%
+//   9: 5.0%
+//   10: 0.0%
+//   11: 5.0%
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(96.0,1184.0)
+:Sending Touch (ACTION_UP): 0:(98.674805,1187.9492)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.AlbumDetailActivity } in package com.example.aplicacionvinilos
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(300.0,922.0)
+:Sending Touch (ACTION_UP): 0:(293.4912,923.0596)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending rotation degree=0, persist=false
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(287.0,1013.0)
+:Sending Touch (ACTION_MOVE): 0:(292.62012,1023.19727)
+:Sending Touch (ACTION_MOVE): 0:(301.2588,1023.416)
+:Sending Touch (ACTION_MOVE): 0:(305.83008,1033.8623)
+:Sending Touch (ACTION_MOVE): 0:(309.70312,1042.8066)
+:Sending Touch (ACTION_MOVE): 0:(317.35156,1049.3193)
+:Sending Touch (ACTION_UP): 0:(324.81543,1056.6768)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(14.0,1459.0)
+:Sending Touch (ACTION_UP): 0:(12.239258,1458.2178)
+Sleeping for 300 milliseconds
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Touch (ACTION_DOWN): 0:(591.0,848.0)
+:Sending Touch (ACTION_UP): 0:(573.38477,845.8301)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(337.0,1127.0)
+:Sending Touch (ACTION_UP): 0:(346.79004,1130.0879)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.AlbumDetailActivity } in package com.example.aplicacionvinilos
+:Sending Touch (ACTION_DOWN): 0:(168.0,1405.0)
+    // Injection Failed
+:Sending Touch (ACTION_UP): 0:(170.43457,1405.2363)
+    // Injection Failed
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(149.0,1485.0)
+:Sending Touch (ACTION_UP): 0:(140.1416,1497.6387)
+Sleeping for 300 milliseconds
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending rotation degree=2, persist=false
+Sleeping for 300 milliseconds
+:Sending rotation degree=2, persist=false
+Sleeping for 300 milliseconds
+:Sending rotation degree=3, persist=true
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1435.0,175.0)
+:Sending Touch (ACTION_MOVE): 0:(1426.291,159.87012)
+:Sending Touch (ACTION_MOVE): 0:(1422.4238,154.26953)
+:Sending Touch (ACTION_MOVE): 0:(1419.706,138.86035)
+:Sending Touch (ACTION_UP): 0:(1412.8125,117.36621)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1332.0,310.0)
+:Sending Touch (ACTION_UP): 0:(1337.418,306.3506)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.AlbumDetailActivity } in package com.example.aplicacionvinilos
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending rotation degree=2, persist=false
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(416.0,1511.0)
+:Sending Touch (ACTION_UP): 0:(430.57422,1516.3994)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.CollectorListActivity } in package com.example.aplicacionvinilos
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Key (ACTION_DOWN): 150    // KEYCODE_NUMPAD_6
+:Sending Key (ACTION_UP): 150    // KEYCODE_NUMPAD_6
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(293.0,584.0)
+:Sending Touch (ACTION_UP): 0:(288.9297,586.55176)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(513.0,397.0)
+:Sending Touch (ACTION_UP): 0:(500.87207,389.1748)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(173.0,269.0)
+:Sending Touch (ACTION_UP): 0:(189.43652,268.10742)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.CollectorDetailActivity } in package com.example.aplicacionvinilos
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(247.0,126.0)
+:Sending Touch (ACTION_UP): 0:(254.79785,127.45117)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(278.0,1062.0)
+:Sending Touch (ACTION_MOVE): 0:(274.83594,1062.0596)
+:Sending Touch (ACTION_MOVE): 0:(272.03906,1062.0684)
+:Sending Touch (ACTION_MOVE): 0:(265.88965,1065.9443)
+:Sending Touch (ACTION_MOVE): 0:(248.71582,1067.3887)
+:Sending Touch (ACTION_MOVE): 0:(234.625,1069.8232)
+:Sending Touch (ACTION_MOVE): 0:(220.78809,1075.9072)
+:Sending Touch (ACTION_MOVE): 0:(209.96973,1080.1084)
+:Sending Touch (ACTION_MOVE): 0:(202.56152,1082.9932)
+:Sending Touch (ACTION_MOVE): 0:(201.00488,1087.8828)
+:Sending Touch (ACTION_UP): 0:(200.48828,1090.666)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(402.0,1373.0)
+:Sending Touch (ACTION_MOVE): 0:(392.69434,1373.2148)
+:Sending Touch (ACTION_MOVE): 0:(384.19043,1373.2188)
+:Sending Touch (ACTION_MOVE): 0:(372.0166,1373.3779)
+:Sending Touch (ACTION_UP): 0:(369.29395,1373.5752)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(37.0,1407.0)
+:Sending Touch (ACTION_MOVE): 0:(37.07715,1405.791)
+:Sending Touch (ACTION_MOVE): 0:(37.41211,1405.4434)
+:Sending Touch (ACTION_MOVE): 0:(38.23047,1401.0059)
+:Sending Touch (ACTION_UP): 0:(38.805664,1398.2148)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.AlbumListActivity } in package com.example.aplicacionvinilos
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Key (ACTION_DOWN): 251    // KEYCODE_TV_INPUT_VGA_1
+:Sending Key (ACTION_UP): 251    // KEYCODE_TV_INPUT_VGA_1
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(618.0,727.0)
+:Sending Touch (ACTION_UP): 0:(606.792,727.59375)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.AlbumDetailActivity } in package com.example.aplicacionvinilos
+:Sending rotation degree=0, persist=true
+    //[calendar_time:2026-11-28 20:36:26.831  system_uptime:1711328075]
+    // Sending event #100
+Sleeping for 300 milliseconds
+    //[calendar_time:2026-11-28 20:36:27.142  system_uptime:1711328376]
+    // Sending event #100
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(625.0,843.0)
+:Sending Touch (ACTION_UP): 0:(620.7031,828.54395)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(413.0,1497.0)
+:Sending Touch (ACTION_UP): 0:(408.66016,1516.6084)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.CollectorListActivity } in package com.example.aplicacionvinilos
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Touch (ACTION_DOWN): 0:(24.0,865.0)
+:Sending Touch (ACTION_MOVE): 0:(16.96582,865.34375)
+:Sending Touch (ACTION_UP): 0:(14.6171875,873.24023)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(436.0,1301.0)
+:Sending Touch (ACTION_MOVE): 0:(433.52637,1299.5889)
+:Sending Touch (ACTION_MOVE): 0:(426.00098,1289.2539)
+:Sending Touch (ACTION_MOVE): 0:(408.93555,1289.0967)
+:Sending Touch (ACTION_MOVE): 0:(397.9004,1280.3848)
+:Sending Touch (ACTION_MOVE): 0:(395.83008,1269.3857)
+:Sending Touch (ACTION_MOVE): 0:(389.26172,1269.1875)
+:Sending Touch (ACTION_UP): 0:(388.16016,1261.7295)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(344.0,295.0)
+:Sending Touch (ACTION_UP): 0:(340.39355,274.54297)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.CollectorDetailActivity } in package com.example.aplicacionvinilos
+:Sending Touch (ACTION_DOWN): 0:(170.0,134.0)
+:Sending Touch (ACTION_UP): 0:(168.68555,134.38867)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(490.0,418.0)
+:Sending Touch (ACTION_UP): 0:(495.18066,419.91797)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(320.0,186.0)
+:Sending Touch (ACTION_UP): 0:(321.6748,187.36035)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(714.0,1047.0)
+:Sending Touch (ACTION_MOVE): 0:(720.0,1038.3193)
+:Sending Touch (ACTION_MOVE): 0:(720.0,1035.0166)
+:Sending Touch (ACTION_MOVE): 0:(720.0,1019.80664)
+:Sending Touch (ACTION_MOVE): 0:(720.0,1018.13574)
+:Sending Touch (ACTION_UP): 0:(720.0,1011.5674)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(248.0,1378.0)
+:Sending Touch (ACTION_UP): 0:(251.21191,1385.3438)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(0.0,1138.0)
+:Sending Touch (ACTION_UP): 0:(16.629883,1146.1729)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(54.0,1192.0)
+:Sending Touch (ACTION_UP): 0:(53.853516,1189.9092)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(572.0,358.0)
+:Sending Touch (ACTION_UP): 0:(587.16016,348.3125)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(226.0,1261.0)
+:Sending Touch (ACTION_MOVE): 0:(223.12695,1276.8242)
+:Sending Touch (ACTION_MOVE): 0:(221.96289,1294.2715)
+:Sending Touch (ACTION_MOVE): 0:(218.13184,1295.4619)
+:Sending Touch (ACTION_MOVE): 0:(213.55762,1301.957)
+:Sending Touch (ACTION_MOVE): 0:(210.22949,1304.3154)
+:Sending Touch (ACTION_MOVE): 0:(205.04297,1313.0547)
+:Sending Touch (ACTION_MOVE): 0:(204.01562,1329.5322)
+:Sending Touch (ACTION_UP): 0:(203.02051,1346.6914)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(496.0,705.0)
+:Sending Touch (ACTION_UP): 0:(485.89746,697.62305)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(132.0,750.0)
+:Sending Touch (ACTION_MOVE): 0:(138.1543,739.58984)
+:Sending Touch (ACTION_MOVE): 0:(154.60449,738.1846)
+:Sending Touch (ACTION_MOVE): 0:(165.1084,731.05664)
+:Sending Touch (ACTION_MOVE): 0:(176.38477,728.18555)
+:Sending Touch (ACTION_UP): 0:(181.33301,726.75586)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(215.0,908.0)
+:Sending Touch (ACTION_UP): 0:(217.6289,906.2178)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 312    // KEYCODE_RECENT_APPS
+:Sending Key (ACTION_UP): 312    // KEYCODE_RECENT_APPS
+Sleeping for 300 milliseconds
+:Sending rotation degree=3, persist=false
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(407.0,61.0)
+:Sending Touch (ACTION_MOVE): 0:(402.67285,59.791992)
+:Sending Touch (ACTION_MOVE): 0:(398.90527,59.086914)
+:Sending Touch (ACTION_MOVE): 0:(395.43262,58.73242)
+:Sending Touch (ACTION_MOVE): 0:(385.1875,58.55371)
+:Sending Touch (ACTION_MOVE): 0:(376.65332,56.532227)
+:Sending Touch (ACTION_MOVE): 0:(367.88477,54.876953)
+:Sending Touch (ACTION_UP): 0:(364.12988,52.80664)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(140.0,123.0)
+:Sending Touch (ACTION_MOVE): 0:(125.80176,108.62988)
+:Sending Touch (ACTION_MOVE): 0:(116.828125,97.328125)
+:Sending Touch (ACTION_MOVE): 0:(108.26758,91.62012)
+:Sending Touch (ACTION_MOVE): 0:(96.71875,82.555664)
+:Sending Touch (ACTION_UP): 0:(81.13379,81.887695)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(699.0,774.0)
+:Sending Touch (ACTION_UP): 0:(700.9834,774.38574)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(583.0,1362.0)
+:Sending Touch (ACTION_MOVE): 0:(569.09375,1371.6299)
+    //[calendar_time:2026-11-28 20:36:38.564  system_uptime:1711339798]
+    // Sending event #200
+:Sending Touch (ACTION_MOVE): 0:(564.1416,1382.832)
+:Sending Touch (ACTION_MOVE): 0:(548.6279,1394.8232)
+:Sending Touch (ACTION_MOVE): 0:(536.0469,1402.376)
+:Sending Touch (ACTION_MOVE): 0:(534.6279,1405.6387)
+:Sending Touch (ACTION_MOVE): 0:(526.7793,1410.7422)
+:Sending Touch (ACTION_MOVE): 0:(519.0205,1412.3574)
+:Sending Touch (ACTION_UP): 0:(502.34277,1419.1016)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(323.0,1158.0)
+:Sending Touch (ACTION_MOVE): 0:(328.00586,1159.2344)
+:Sending Touch (ACTION_MOVE): 0:(336.3994,1166.9375)
+:Sending Touch (ACTION_MOVE): 0:(338.11133,1187.6494)
+:Sending Touch (ACTION_MOVE): 0:(352.02148,1191.3008)
+:Sending Touch (ACTION_MOVE): 0:(354.74707,1202.083)
+:Sending Touch (ACTION_MOVE): 0:(367.0254,1224.665)
+:Sending Touch (ACTION_UP): 0:(376.41504,1246.6602)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(514.0,730.0)
+:Sending Touch (ACTION_UP): 0:(513.96094,733.69336)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(620.0,1112.0)
+:Sending Touch (ACTION_UP): 0:(619.4336,1098.419)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(502.0,12.0)
+:Sending Touch (ACTION_MOVE): 0:(492.84082,2.4902344)
+:Sending Touch (ACTION_MOVE): 0:(487.44727,0.0)
+:Sending Touch (ACTION_MOVE): 0:(479.27832,0.0)
+:Sending Touch (ACTION_MOVE): 0:(467.6748,0.0)
+:Sending Touch (ACTION_MOVE): 0:(463.01855,0.0)
+:Sending Touch (ACTION_MOVE): 0:(462.5791,0.0)
+:Sending Touch (ACTION_UP): 0:(457.8457,0.0)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(61.0,733.0)
+:Sending Touch (ACTION_MOVE): 0:(61.20117,734.2529)
+:Sending Touch (ACTION_MOVE): 0:(65.49414,739.60547)
+:Sending Touch (ACTION_MOVE): 0:(78.3418,749.91895)
+:Sending Touch (ACTION_MOVE): 0:(90.163086,753.2012)
+:Sending Touch (ACTION_UP): 0:(92.24219,756.7363)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(79.0,1182.0)
+:Sending Touch (ACTION_UP): 0:(79.53125,1188.3613)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(97.0,1143.0)
+:Sending Touch (ACTION_UP): 0:(96.0918,1131.0293)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(375.0,610.0)
+:Sending Touch (ACTION_UP): 0:(380.2578,614.09375)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(200.0,257.0)
+:Sending Touch (ACTION_MOVE): 0:(200.97754,265.99316)
+:Sending Touch (ACTION_UP): 0:(202.51172,280.22168)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(714.0,191.0)
+:Sending Touch (ACTION_UP): 0:(714.3467,191.15137)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(367.0,462.0)
+:Sending Touch (ACTION_UP): 0:(369.9336,464.61816)
+Sleeping for 300 milliseconds
+:Sending rotation degree=3, persist=true
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(324.0,714.0)
+:Sending Touch (ACTION_UP): 0:(342.0078,718.4746)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(486.0,610.0)
+:Sending Touch (ACTION_MOVE): 0:(485.21094,618.6533)
+:Sending Touch (ACTION_MOVE): 0:(484.4082,624.8867)
+:Sending Touch (ACTION_MOVE): 0:(484.25684,626.47363)
+:Sending Touch (ACTION_MOVE): 0:(483.0078,630.5449)
+:Sending Touch (ACTION_MOVE): 0:(483.00098,635.4043)
+:Sending Touch (ACTION_MOVE): 0:(482.57812,643.30176)
+:Sending Touch (ACTION_MOVE): 0:(481.54688,651.5498)
+:Sending Touch (ACTION_MOVE): 0:(481.1377,658.11035)
+:Sending Touch (ACTION_MOVE): 0:(480.4209,663.2471)
+:Sending Touch (ACTION_UP): 0:(479.5254,665.9414)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 69    // KEYCODE_MINUS
+:Sending Key (ACTION_UP): 69    // KEYCODE_MINUS
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(360.0,376.0)
+:Sending Touch (ACTION_UP): 0:(371.5254,392.1748)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(603.0,337.0)
+:Sending Touch (ACTION_MOVE): 0:(594.75684,335.09766)
+:Sending Touch (ACTION_MOVE): 0:(588.7178,333.23047)
+:Sending Touch (ACTION_MOVE): 0:(583.81055,333.0039)
+:Sending Touch (ACTION_MOVE): 0:(579.9717,331.4082)
+:Sending Touch (ACTION_MOVE): 0:(573.71094,328.4463)
+:Sending Touch (ACTION_MOVE): 0:(569.8584,328.07422)
+:Sending Touch (ACTION_MOVE): 0:(562.74316,327.90918)
+:Sending Touch (ACTION_MOVE): 0:(561.97656,325.17383)
+:Sending Touch (ACTION_MOVE): 0:(555.3828,322.74512)
+:Sending Touch (ACTION_UP): 0:(551.35547,322.042)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(338.0,165.0)
+:Sending Touch (ACTION_UP): 0:(345.49512,163.9414)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(272.0,303.0)
+:Sending Touch (ACTION_UP): 0:(259.05957,294.15137)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(987.0,111.0)
+:Sending Touch (ACTION_UP): 0:(991.4795,110.140625)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1213.0,571.0)
+:Sending Touch (ACTION_UP): 0:(1213.1602,575.46387)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1165.0,699.0)
+    //[calendar_time:2026-11-28 20:36:48.269  system_uptime:1711349509]
+    // Sending event #300
+:Sending Touch (ACTION_UP): 0:(1172.333,696.6367)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1487.0,580.0)
+:Sending Touch (ACTION_UP): 0:(1485.4092,579.93066)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending rotation degree=3, persist=false
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(856.0,132.0)
+:Sending Touch (ACTION_UP): 0:(867.5078,131.53711)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1055.0,651.0)
+:Sending Touch (ACTION_MOVE): 0:(1054.1865,650.25)
+:Sending Touch (ACTION_MOVE): 0:(1053.79,644.28613)
+:Sending Touch (ACTION_MOVE): 0:(1051.8516,636.2373)
+:Sending Touch (ACTION_MOVE): 0:(1051.376,634.999)
+:Sending Touch (ACTION_MOVE): 0:(1050.1885,630.0635)
+:Sending Touch (ACTION_MOVE): 0:(1048.8203,621.39844)
+:Sending Touch (ACTION_UP): 0:(1048.3877,615.63086)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(930.0,713.0)
+:Sending Touch (ACTION_MOVE): 0:(930.47363,711.14746)
+:Sending Touch (ACTION_UP): 0:(930.75684,705.4697)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1285.0,413.0)
+:Sending Touch (ACTION_UP): 0:(1268.3662,424.80273)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(602.0,112.0)
+:Sending Touch (ACTION_MOVE): 0:(607.6201,111.36328)
+:Sending Touch (ACTION_MOVE): 0:(610.8203,106.48926)
+:Sending Touch (ACTION_MOVE): 0:(615.124,101.58496)
+:Sending Touch (ACTION_MOVE): 0:(615.27734,99.512695)
+:Sending Touch (ACTION_MOVE): 0:(619.4834,93.37305)
+:Sending Touch (ACTION_MOVE): 0:(622.86523,90.640625)
+:Sending Touch (ACTION_UP): 0:(629.46094,85.52734)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(765.0,277.0)
+:Sending Touch (ACTION_MOVE): 0:(761.6162,267.2246)
+:Sending Touch (ACTION_MOVE): 0:(758.70215,267.01953)
+:Sending Touch (ACTION_MOVE): 0:(751.9844,250.73145)
+:Sending Touch (ACTION_MOVE): 0:(745.8574,247.17969)
+:Sending Touch (ACTION_MOVE): 0:(744.52734,231.70996)
+:Sending Touch (ACTION_MOVE): 0:(740.5576,230.11914)
+:Sending Touch (ACTION_UP): 0:(739.3779,209.5166)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(538.0,313.0)
+:Sending Touch (ACTION_UP): 0:(538.0322,307.0957)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1325.0,492.0)
+:Sending Touch (ACTION_UP): 0:(1339.7734,489.0039)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(75.0,429.0)
+:Sending Touch (ACTION_UP): 0:(79.009766,417.30957)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1407.0,696.0)
+:Sending Touch (ACTION_UP): 0:(1399.1377,695.39453)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(236.0,331.0)
+:Sending Touch (ACTION_MOVE): 0:(233.54102,331.125)
+:Sending Touch (ACTION_MOVE): 0:(229.22266,331.15625)
+:Sending Touch (ACTION_MOVE): 0:(222.3457,331.58203)
+:Sending Touch (ACTION_MOVE): 0:(218.51367,332.40625)
+:Sending Touch (ACTION_UP): 0:(210.76953,333.02637)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1183.0,665.0)
+:Sending Touch (ACTION_UP): 0:(1186.8711,674.2168)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(14.0,713.0)
+:Sending Touch (ACTION_UP): 0:(15.3828125,717.16406)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(791.0,443.0)
+:Sending Touch (ACTION_UP): 0:(801.44434,443.833)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(848.0,533.0)
+:Sending Touch (ACTION_UP): 0:(834.06836,528.958)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 204    // KEYCODE_LANGUAGE_SWITCH
+:Sending Key (ACTION_UP): 204    // KEYCODE_LANGUAGE_SWITCH
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(213.0,30.0)
+:Sending Touch (ACTION_UP): 0:(228.49219,32.55664)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(490.0,488.0)
+:Sending Touch (ACTION_UP): 0:(481.2959,483.98438)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1088.0,265.0)
+:Sending Touch (ACTION_UP): 0:(1095.8691,265.0996)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 30    // KEYCODE_B
+:Sending Key (ACTION_UP): 30    // KEYCODE_B
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(817.0,156.0)
+:Sending Touch (ACTION_UP): 0:(813.8496,157.87793)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 271    // KEYCODE_DPAD_DOWN_RIGHT
+:Sending Key (ACTION_UP): 271    // KEYCODE_DPAD_DOWN_RIGHT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1469.0,716.0)
+:Sending Touch (ACTION_MOVE): 0:(1472.4502,706.79395)
+:Sending Touch (ACTION_MOVE): 0:(1484.3643,691.59863)
+:Sending Touch (ACTION_MOVE): 0:(1492.4697,680.74805)
+:Sending Touch (ACTION_MOVE): 0:(1500.4609,671.15625)
+:Sending Touch (ACTION_MOVE): 0:(1512.2754,653.8633)
+:Sending Touch (ACTION_MOVE): 0:(1516.498,642.2793)
+:Sending Touch (ACTION_UP): 0:(1523.1025,626.64844)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1066.0,222.0)
+:Sending Touch (ACTION_UP): 0:(1062.042,211.40625)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(223.0,174.0)
+:Sending Touch (ACTION_UP): 0:(229.04297,174.10547)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1133.0,718.0)
+:Sending Touch (ACTION_UP): 0:(1123.6504,699.29297)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(9.0,421.0)
+:Sending Touch (ACTION_MOVE): 0:(9.124023,430.07227)
+    //[calendar_time:2026-11-28 20:37:00.677  system_uptime:1711361911]
+    // Sending event #400
+:Sending Touch (ACTION_MOVE): 0:(9.3046875,430.71484)
+:Sending Touch (ACTION_MOVE): 0:(9.369141,439.9961)
+:Sending Touch (ACTION_MOVE): 0:(9.514648,441.26465)
+:Sending Touch (ACTION_MOVE): 0:(9.649414,457.9414)
+:Sending Touch (ACTION_MOVE): 0:(9.80957,458.2666)
+:Sending Touch (ACTION_MOVE): 0:(9.830078,465.34277)
+:Sending Touch (ACTION_UP): 0:(10.021484,476.59082)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 230    // KEYCODE_TV_DATA_SERVICE
+:Sending Key (ACTION_UP): 230    // KEYCODE_TV_DATA_SERVICE
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(513.0,1356.0)
+:Sending Touch (ACTION_UP): 0:(509.53613,1369.458)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(199.0,1296.0)
+:Sending Touch (ACTION_UP): 0:(197.66504,1293.4668)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(670.0,446.0)
+:Sending Touch (ACTION_MOVE): 0:(671.1738,457.54102)
+:Sending Touch (ACTION_MOVE): 0:(671.30273,473.63574)
+:Sending Touch (ACTION_MOVE): 0:(672.20703,492.23926)
+:Sending Touch (ACTION_MOVE): 0:(672.41895,508.45996)
+:Sending Touch (ACTION_MOVE): 0:(672.4209,515.9053)
+:Sending Touch (ACTION_UP): 0:(673.7012,519.94824)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(328.0,1019.0)
+:Sending Touch (ACTION_UP): 0:(323.7002,1018.44824)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(296.0,1586.0)
+:Sending Touch (ACTION_UP): 0:(300.1377,1600.0)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(11.0,1409.0)
+:Sending Touch (ACTION_UP): 0:(5.4921875,1404.9395)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(101.0,1289.0)
+:Sending Touch (ACTION_UP): 0:(104.08594,1301.0742)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(337.0,1296.0)
+:Sending Touch (ACTION_MOVE): 0:(334.5791,1296.0801)
+:Sending Touch (ACTION_MOVE): 0:(331.93848,1296.0898)
+:Sending Touch (ACTION_MOVE): 0:(330.1455,1296.2803)
+:Sending Touch (ACTION_UP): 0:(330.1006,1296.8975)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(387.0,290.0)
+:Sending Touch (ACTION_UP): 0:(382.91895,281.89453)
+Sleeping for 300 milliseconds
+:Sending rotation degree=2, persist=true
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(285.0,321.0)
+:Sending Touch (ACTION_UP): 0:(266.51465,320.21484)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 117    // KEYCODE_META_LEFT
+:Sending Key (ACTION_UP): 117    // KEYCODE_META_LEFT
+Sleeping for 300 milliseconds
+    // Rejecting start of Intent { pkg=com.google.android.googlequicksearchbox cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.assistant.surfaces.voice.robin.ui.floaty.activity.FloatyActivity } in package com.google.android.googlequicksearchbox
+:Sending Touch (ACTION_DOWN): 0:(458.0,807.0)
+:Sending Touch (ACTION_UP): 0:(476.59473,789.69336)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(512.0,1070.0)
+:Sending Touch (ACTION_MOVE): 0:(512.1543,1065.8857)
+:Sending Touch (ACTION_MOVE): 0:(512.3828,1047.7266)
+:Sending Touch (ACTION_UP): 0:(513.1787,1043.3984)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(714.0,1025.0)
+:Sending Touch (ACTION_MOVE): 0:(714.19824,1019.3154)
+:Sending Touch (ACTION_MOVE): 0:(714.39746,1012.7637)
+:Sending Touch (ACTION_MOVE): 0:(714.5908,998.90234)
+:Sending Touch (ACTION_UP): 0:(714.86816,993.8125)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(537.0,537.0)
+:Sending Touch (ACTION_UP): 0:(529.19727,527.9717)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(464.0,1185.0)
+:Sending Touch (ACTION_MOVE): 0:(467.12012,1181.4336)
+:Sending Touch (ACTION_MOVE): 0:(468.38184,1181.2188)
+:Sending Touch (ACTION_MOVE): 0:(472.45703,1180.0186)
+:Sending Touch (ACTION_MOVE): 0:(475.87402,1178.2012)
+:Sending Touch (ACTION_MOVE): 0:(478.37695,1169.9248)
+:Sending Touch (ACTION_MOVE): 0:(479.6045,1169.2041)
+:Sending Touch (ACTION_MOVE): 0:(482.52246,1162.3125)
+:Sending Touch (ACTION_UP): 0:(484.57812,1160.959)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(155.0,1055.0)
+:Sending Touch (ACTION_MOVE): 0:(151.43945,1051.249)
+:Sending Touch (ACTION_MOVE): 0:(150.04492,1050.7715)
+:Sending Touch (ACTION_MOVE): 0:(148.0664,1048.2979)
+:Sending Touch (ACTION_MOVE): 0:(146.27246,1046.2949)
+:Sending Touch (ACTION_MOVE): 0:(143.09961,1044.7256)
+:Sending Touch (ACTION_MOVE): 0:(141.99023,1043.1973)
+:Sending Touch (ACTION_MOVE): 0:(138.94336,1042.8242)
+:Sending Touch (ACTION_MOVE): 0:(138.33398,1042.4014)
+:Sending Touch (ACTION_MOVE): 0:(135.45605,1039.2803)
+:Sending Touch (ACTION_UP): 0:(134.61816,1036.8955)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending rotation degree=0, persist=false
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(119.0,1178.0)
+:Sending Touch (ACTION_UP): 0:(127.74219,1174.3037)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(264.0,801.0)
+:Sending Touch (ACTION_MOVE): 0:(270.65137,798.93164)
+:Sending Touch (ACTION_MOVE): 0:(276.82324,784.0488)
+:Sending Touch (ACTION_MOVE): 0:(280.41992,760.6572)
+:Sending Touch (ACTION_MOVE): 0:(287.31152,750.70215)
+:Sending Touch (ACTION_MOVE): 0:(293.46973,743.16797)
+:Sending Touch (ACTION_UP): 0:(293.94824,725.71875)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(326.0,674.0)
+:Sending Touch (ACTION_UP): 0:(322.78125,670.1758)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(314.0,242.0)
+:Sending Touch (ACTION_MOVE): 0:(307.22656,242.54785)
+:Sending Touch (ACTION_MOVE): 0:(303.8457,242.89648)
+:Sending Touch (ACTION_UP): 0:(298.6797,243.00195)
+Sleeping for 300 milliseconds
+:Sending rotation degree=3, persist=true
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(846.0,592.0)
+:Sending Touch (ACTION_MOVE): 0:(842.6875,603.33105)
+    //[calendar_time:2026-11-28 20:37:10.427  system_uptime:1711371660]
+    // Sending event #500
+:Sending Touch (ACTION_MOVE): 0:(842.6211,611.69824)
+:Sending Touch (ACTION_MOVE): 0:(840.6201,614.4121)
+:Sending Touch (ACTION_UP): 0:(840.4219,622.95996)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(739.0,115.0)
+:Sending Touch (ACTION_UP): 0:(729.07715,121.72363)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(428.0,391.0)
+:Sending Touch (ACTION_UP): 0:(440.70117,388.84375)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1587.0,256.0)
+:Sending Touch (ACTION_UP): 0:(1586.9873,253.43066)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(939.0,388.0)
+:Sending Touch (ACTION_UP): 0:(929.07227,387.79492)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(238.0,648.0)
+:Sending Touch (ACTION_UP): 0:(234.7832,644.4678)
+Sleeping for 300 milliseconds
+:Sending rotation degree=0, persist=true
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(344.0,1325.0)
+    // Injection Failed
+:Sending Touch (ACTION_UP): 0:(354.78906,1324.7744)
+    // Injection Failed
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(398.0,1134.0)
+:Sending Touch (ACTION_MOVE): 0:(402.13867,1120.248)
+:Sending Touch (ACTION_MOVE): 0:(421.17676,1110.4961)
+:Sending Touch (ACTION_MOVE): 0:(421.20215,1099.9102)
+:Sending Touch (ACTION_MOVE): 0:(430.09375,1088.5957)
+:Sending Touch (ACTION_MOVE): 0:(444.55273,1082.3379)
+:Sending Touch (ACTION_MOVE): 0:(451.88965,1067.7705)
+:Sending Touch (ACTION_MOVE): 0:(466.31543,1061.2471)
+:Sending Touch (ACTION_UP): 0:(479.84082,1047.2461)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(9.0,641.0)
+:Sending Touch (ACTION_MOVE): 0:(0.0,659.4922)
+:Sending Touch (ACTION_MOVE): 0:(0.0,663.46875)
+:Sending Touch (ACTION_MOVE): 0:(0.0,679.124)
+:Sending Touch (ACTION_MOVE): 0:(0.0,685.98535)
+:Sending Touch (ACTION_MOVE): 0:(0.0,698.4512)
+:Sending Touch (ACTION_MOVE): 0:(0.0,698.4951)
+:Sending Touch (ACTION_MOVE): 0:(0.0,706.2207)
+:Sending Touch (ACTION_UP): 0:(0.0,711.69824)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(587.0,450.0)
+:Sending Touch (ACTION_MOVE): 0:(588.5664,440.81445)
+:Sending Touch (ACTION_MOVE): 0:(588.7451,438.87793)
+:Sending Touch (ACTION_MOVE): 0:(594.87305,424.44824)
+:Sending Touch (ACTION_MOVE): 0:(595.3633,423.63477)
+:Sending Touch (ACTION_MOVE): 0:(599.5117,423.22852)
+:Sending Touch (ACTION_MOVE): 0:(602.94336,408.19336)
+:Sending Touch (ACTION_MOVE): 0:(606.8838,401.1377)
+:Sending Touch (ACTION_UP): 0:(608.83984,387.9004)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(652.0,1378.0)
+:Sending Touch (ACTION_MOVE): 0:(645.792,1381.2129)
+:Sending Touch (ACTION_MOVE): 0:(644.5449,1384.5645)
+:Sending Touch (ACTION_UP): 0:(641.09863,1390.3262)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(514.0,83.0)
+:Sending Touch (ACTION_UP): 0:(519.08203,85.59277)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(344.0,547.0)
+:Sending Touch (ACTION_UP): 0:(336.58203,555.57324)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(69.0,799.0)
+:Sending Touch (ACTION_UP): 0:(74.56055,796.3135)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(467.0,1411.0)
+:Sending Touch (ACTION_UP): 0:(454.78906,1421.669)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(243.0,961.0)
+:Sending Touch (ACTION_UP): 0:(247.08789,975.6826)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(363.0,697.0)
+:Sending Touch (ACTION_UP): 0:(376.6504,695.7373)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(125.0,1550.0)
+:Sending Touch (ACTION_MOVE): 0:(128.43555,1548.2568)
+:Sending Touch (ACTION_MOVE): 0:(130.04297,1542.1309)
+:Sending Touch (ACTION_MOVE): 0:(130.75293,1538.6504)
+:Sending Touch (ACTION_MOVE): 0:(134.29785,1530.9658)
+:Sending Touch (ACTION_MOVE): 0:(137.09766,1525.2627)
+:Sending Touch (ACTION_UP): 0:(137.20312,1523.3916)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(41.0,658.0)
+:Sending Touch (ACTION_UP): 0:(48.679688,644.25684)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(705.0,483.0)
+:Sending Touch (ACTION_UP): 0:(704.9424,487.09277)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(285.0,1520.0)
+:Sending Touch (ACTION_UP): 0:(269.79395,1505.5605)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(132.0,731.0)
+:Sending Touch (ACTION_UP): 0:(137.63086,736.2988)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(111.0,232.0)
+:Sending Touch (ACTION_UP): 0:(112.54199,237.05762)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(82.0,681.0)
+:Sending Touch (ACTION_MOVE): 0:(84.69043,680.59766)
+:Sending Touch (ACTION_UP): 0:(87.09375,679.65625)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(25.0,1089.0)
+:Sending Touch (ACTION_MOVE): 0:(32.535156,1087.6816)
+:Sending Touch (ACTION_MOVE): 0:(42.316406,1086.2031)
+:Sending Touch (ACTION_MOVE): 0:(50.78125,1085.8936)
+:Sending Touch (ACTION_UP): 0:(64.19531,1084.0684)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+    //[calendar_time:2026-11-28 20:37:20.999  system_uptime:1711382233]
+    // Sending event #600
+Sleeping for 300 milliseconds
+    //[calendar_time:2026-11-28 20:37:21.300  system_uptime:1711382534]
+    // Sending event #600
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(367.0,224.0)
+:Sending Touch (ACTION_UP): 0:(366.6377,224.9248)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(223.0,1432.0)
+:Sending Touch (ACTION_MOVE): 0:(209.16797,1440.9502)
+:Sending Touch (ACTION_MOVE): 0:(195.86523,1451.0293)
+:Sending Touch (ACTION_MOVE): 0:(178.86426,1461.4385)
+:Sending Touch (ACTION_MOVE): 0:(166.92773,1464.1396)
+:Sending Touch (ACTION_MOVE): 0:(164.17188,1467.3213)
+:Sending Touch (ACTION_MOVE): 0:(150.64355,1474.2021)
+:Sending Touch (ACTION_MOVE): 0:(146.39355,1488.5322)
+:Sending Touch (ACTION_MOVE): 0:(135.92383,1495.1533)
+:Sending Touch (ACTION_UP): 0:(131.08203,1502.5371)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 66    // KEYCODE_ENTER
+:Sending Key (ACTION_UP): 66    // KEYCODE_ENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(371.0,1445.0)
+:Sending Touch (ACTION_UP): 0:(371.58203,1462.1914)
+Sleeping for 300 milliseconds
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Touch (ACTION_DOWN): 0:(283.0,755.0)
+:Sending Touch (ACTION_UP): 0:(291.4746,756.8545)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(34.0,791.0)
+:Sending Touch (ACTION_UP): 0:(30.264648,797.6797)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(111.0,315.0)
+:Sending Touch (ACTION_MOVE): 0:(111.02637,303.27148)
+:Sending Touch (ACTION_MOVE): 0:(111.163086,295.37598)
+:Sending Touch (ACTION_MOVE): 0:(111.31348,291.69727)
+:Sending Touch (ACTION_MOVE): 0:(111.40332,291.2129)
+:Sending Touch (ACTION_MOVE): 0:(111.42969,289.28125)
+:Sending Touch (ACTION_MOVE): 0:(111.49902,277.18066)
+:Sending Touch (ACTION_MOVE): 0:(111.56641,268.73535)
+:Sending Touch (ACTION_UP): 0:(111.57031,254.50977)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(456.0,658.0)
+:Sending Touch (ACTION_UP): 0:(446.46484,665.55176)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 27    // KEYCODE_CAMERA
+:Sending Key (ACTION_UP): 27    // KEYCODE_CAMERA
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(135.0,329.0)
+:Sending Touch (ACTION_UP): 0:(115.66016,328.86816)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.CollectorDetailActivity } in package com.example.aplicacionvinilos
+:Sending Key (ACTION_DOWN): 65    // KEYCODE_ENVELOPE
+    // Rejecting start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.hihonor.email/com.android.email.activity.Welcome } in package com.hihonor.email
+:Sending Key (ACTION_UP): 65    // KEYCODE_ENVELOPE
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(445.0,680.0)
+:Sending Touch (ACTION_MOVE): 0:(448.56348,683.07715)
+:Sending Touch (ACTION_MOVE): 0:(449.8584,686.72363)
+:Sending Touch (ACTION_MOVE): 0:(454.18848,688.7373)
+:Sending Touch (ACTION_MOVE): 0:(456.35254,695.5303)
+:Sending Touch (ACTION_MOVE): 0:(457.16113,703.9824)
+:Sending Touch (ACTION_UP): 0:(458.99316,704.3076)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(200.0,1111.0)
+:Sending Touch (ACTION_UP): 0:(190.31445,1114.3887)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(155.0,330.0)
+:Sending Touch (ACTION_UP): 0:(158.54199,329.27148)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(629.0,1255.0)
+:Sending Touch (ACTION_MOVE): 0:(637.15234,1260.7354)
+:Sending Touch (ACTION_MOVE): 0:(640.7295,1275.8877)
+:Sending Touch (ACTION_MOVE): 0:(652.7256,1288.7529)
+:Sending Touch (ACTION_UP): 0:(656.1543,1290.958)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(56.0,1354.0)
+:Sending Touch (ACTION_UP): 0:(68.109375,1345.8682)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(32.0,1016.0)
+:Sending Touch (ACTION_UP): 0:(22.00586,1015.5654)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(176.0,926.0)
+:Sending Touch (ACTION_UP): 0:(164.57715,919.39453)
+Sleeping for 300 milliseconds
+:Sending rotation degree=3, persist=false
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(790.0,602.0)
+:Sending Touch (ACTION_UP): 0:(790.29785,607.6699)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(446.0,395.0)
+:Sending Touch (ACTION_MOVE): 0:(440.54688,398.36426)
+:Sending Touch (ACTION_MOVE): 0:(437.19434,406.7871)
+:Sending Touch (ACTION_MOVE): 0:(435.46777,408.5244)
+:Sending Touch (ACTION_MOVE): 0:(430.22852,414.78125)
+:Sending Touch (ACTION_MOVE): 0:(421.84277,415.9297)
+:Sending Touch (ACTION_MOVE): 0:(414.4297,422.23438)
+:Sending Touch (ACTION_MOVE): 0:(414.3086,424.06152)
+:Sending Touch (ACTION_UP): 0:(406.0293,430.5381)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1477.0,712.0)
+:Sending Touch (ACTION_MOVE): 0:(1478.3379,720.0)
+:Sending Touch (ACTION_MOVE): 0:(1488.3848,720.0)
+:Sending Touch (ACTION_UP): 0:(1488.6064,720.0)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1206.0,250.0)
+:Sending Touch (ACTION_UP): 0:(1207.1973,252.52246)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(336.0,138.0)
+:Sending Touch (ACTION_UP): 0:(357.01953,138.16797)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1344.0,621.0)
+:Sending Touch (ACTION_UP): 0:(1339.9805,635.93945)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(595.0,46.0)
+:Sending Touch (ACTION_UP): 0:(592.74023,52.195312)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+    //[calendar_time:2026-11-28 20:37:32.224  system_uptime:1711393458]
+    // Sending event #700
+Sleeping for 300 milliseconds
+    //[calendar_time:2026-11-28 20:37:32.525  system_uptime:1711393759]
+    // Sending event #700
+:Sending Touch (ACTION_DOWN): 0:(500.0,398.0)
+:Sending Touch (ACTION_UP): 0:(498.57812,402.7119)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(63.0,534.0)
+:Sending Touch (ACTION_UP): 0:(53.342773,531.54395)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 212    // KEYCODE_EISU
+:Sending Key (ACTION_UP): 212    // KEYCODE_EISU
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Touch (ACTION_DOWN): 0:(1218.0,582.0)
+:Sending Touch (ACTION_UP): 0:(1213.8809,578.38477)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(19.0,230.0)
+:Sending Touch (ACTION_UP): 0:(9.240234,231.91895)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.CollectorDetailActivity } in package com.example.aplicacionvinilos
+:Sending Touch (ACTION_DOWN): 0:(1470.0,623.0)
+:Sending Touch (ACTION_UP): 0:(1478.2041,608.2949)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(569.0,27.0)
+:Sending Touch (ACTION_UP): 0:(567.75977,22.8125)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1532.0,302.0)
+:Sending Touch (ACTION_MOVE): 0:(1543.8721,318.90723)
+:Sending Touch (ACTION_MOVE): 0:(1557.4512,336.62402)
+:Sending Touch (ACTION_MOVE): 0:(1573.9092,352.63867)
+:Sending Touch (ACTION_MOVE): 0:(1588.624,353.0127)
+:Sending Touch (ACTION_MOVE): 0:(1597.498,363.8545)
+:Sending Touch (ACTION_MOVE): 0:(1598.1348,381.3457)
+:Sending Touch (ACTION_MOVE): 0:(1600.0,394.8789)
+:Sending Touch (ACTION_MOVE): 0:(1600.0,402.85645)
+:Sending Touch (ACTION_UP): 0:(1600.0,412.30957)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1352.0,373.0)
+:Sending Touch (ACTION_UP): 0:(1349.002,368.79297)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(121.0,206.0)
+:Sending Touch (ACTION_UP): 0:(125.42383,203.76562)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1414.0,214.0)
+:Sending Touch (ACTION_UP): 0:(1398.956,215.42773)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(743.0,181.0)
+:Sending Touch (ACTION_UP): 0:(725.3594,200.69043)
+Sleeping for 300 milliseconds
+:Sending rotation degree=0, persist=true
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(320.0,960.0)
+:Sending Touch (ACTION_UP): 0:(319.46094,979.3135)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(80.0,1534.0)
+:Sending Touch (ACTION_UP): 0:(80.47656,1544.3955)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(616.0,1058.0)
+:Sending Touch (ACTION_UP): 0:(615.38086,1070.2607)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(343.0,1454.0)
+:Sending Touch (ACTION_UP): 0:(343.67383,1444.0596)
+Sleeping for 300 milliseconds
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(324.0,514.0)
+:Sending Touch (ACTION_UP): 0:(319.3086,512.3252)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.CollectorDetailActivity } in package com.example.aplicacionvinilos
+:Sending Touch (ACTION_DOWN): 0:(72.0,1221.0)
+:Sending Touch (ACTION_UP): 0:(80.36426,1211.9209)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(313.0,738.0)
+:Sending Touch (ACTION_UP): 0:(317.80273,741.3125)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(265.0,1201.0)
+:Sending Touch (ACTION_UP): 0:(272.38965,1187.5068)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(568.0,446.0)
+:Sending Touch (ACTION_MOVE): 0:(563.20215,465.1006)
+:Sending Touch (ACTION_MOVE): 0:(556.958,467.90723)
+:Sending Touch (ACTION_MOVE): 0:(555.4053,489.39844)
+:Sending Touch (ACTION_MOVE): 0:(552.77734,504.41504)
+:Sending Touch (ACTION_MOVE): 0:(546.8408,524.66016)
+:Sending Touch (ACTION_MOVE): 0:(542.9258,547.041)
+:Sending Touch (ACTION_MOVE): 0:(539.17773,571.74414)
+:Sending Touch (ACTION_MOVE): 0:(536.99414,575.9043)
+:Sending Touch (ACTION_UP): 0:(532.9746,584.13184)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(100.0,1156.0)
+:Sending Touch (ACTION_UP): 0:(98.32422,1144.6455)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(315.0,1464.0)
+:Sending Touch (ACTION_UP): 0:(317.81836,1470.9307)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(679.0,1522.0)
+:Sending Touch (ACTION_MOVE): 0:(684.3213,1521.9824)
+:Sending Touch (ACTION_MOVE): 0:(691.9297,1521.8174)
+:Sending Touch (ACTION_MOVE): 0:(700.38086,1521.6641)
+:Sending Touch (ACTION_MOVE): 0:(705.6885,1521.583)
+:Sending Touch (ACTION_MOVE): 0:(714.5039,1521.4346)
+:Sending Touch (ACTION_UP): 0:(720.0,1521.251)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(82.0,463.0)
+:Sending Touch (ACTION_MOVE): 0:(84.18457,457.62793)
+:Sending Touch (ACTION_MOVE): 0:(86.16504,449.19727)
+:Sending Touch (ACTION_UP): 0:(89.12891,433.72852)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(255.0,357.0)
+:Sending Touch (ACTION_UP): 0:(264.39453,354.51855)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(422.0,135.0)
+:Sending Touch (ACTION_UP): 0:(421.89746,126.958984)
+    //[calendar_time:2026-11-28 20:37:44.876  system_uptime:1711406116]
+    // Sending event #800
+Sleeping for 300 milliseconds
+    //[calendar_time:2026-11-28 20:37:45.183  system_uptime:1711406417]
+    // Sending event #800
+:Sending Touch (ACTION_DOWN): 0:(51.0,1326.0)
+:Sending Touch (ACTION_UP): 0:(49.095703,1302.3633)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 215    // KEYCODE_KATAKANA_HIRAGANA
+:Sending Key (ACTION_UP): 215    // KEYCODE_KATAKANA_HIRAGANA
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(319.0,87.0)
+:Sending Touch (ACTION_MOVE): 0:(304.96484,91.18652)
+:Sending Touch (ACTION_MOVE): 0:(294.6328,107.552734)
+:Sending Touch (ACTION_MOVE): 0:(285.8994,113.61426)
+:Sending Touch (ACTION_MOVE): 0:(280.99512,126.180664)
+:Sending Touch (ACTION_MOVE): 0:(278.74512,126.78516)
+:Sending Touch (ACTION_MOVE): 0:(270.44824,135.8125)
+:Sending Touch (ACTION_MOVE): 0:(259.40918,140.85742)
+:Sending Touch (ACTION_UP): 0:(258.78223,146.40527)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 230    // KEYCODE_TV_DATA_SERVICE
+:Sending Key (ACTION_UP): 230    // KEYCODE_TV_DATA_SERVICE
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(593.0,615.0)
+:Sending Touch (ACTION_MOVE): 0:(592.251,623.4121)
+:Sending Touch (ACTION_MOVE): 0:(591.6875,642.7285)
+:Sending Touch (ACTION_MOVE): 0:(591.38574,659.5635)
+:Sending Touch (ACTION_MOVE): 0:(590.8281,674.5703)
+:Sending Touch (ACTION_MOVE): 0:(590.5674,678.00195)
+:Sending Touch (ACTION_UP): 0:(589.7949,684.666)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(181.0,1072.0)
+:Sending Touch (ACTION_MOVE): 0:(184.42285,1071.3994)
+:Sending Touch (ACTION_MOVE): 0:(201.49805,1070.1055)
+:Sending Touch (ACTION_MOVE): 0:(218.74707,1068.9863)
+:Sending Touch (ACTION_UP): 0:(230.6377,1067.4912)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending rotation degree=2, persist=true
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 104    // KEYCODE_BUTTON_L2
+:Sending Key (ACTION_UP): 104    // KEYCODE_BUTTON_L2
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(383.0,530.0)
+:Sending Touch (ACTION_UP): 0:(360.91895,526.666)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(142.0,1022.0)
+:Sending Touch (ACTION_UP): 0:(163.05371,1015.11523)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(363.0,326.0)
+:Sending Touch (ACTION_MOVE): 0:(348.59863,324.40527)
+:Sending Touch (ACTION_MOVE): 0:(331.6953,321.2246)
+:Sending Touch (ACTION_MOVE): 0:(323.16016,319.00586)
+:Sending Touch (ACTION_MOVE): 0:(304.04883,313.86035)
+:Sending Touch (ACTION_MOVE): 0:(288.12402,311.03125)
+:Sending Touch (ACTION_UP): 0:(283.5957,306.56152)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(249.0,1074.0)
+:Sending Touch (ACTION_UP): 0:(249.10449,1059.4238)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(401.0,755.0)
+:Sending Touch (ACTION_UP): 0:(400.38672,741.02637)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(442.0,339.0)
+:Sending Touch (ACTION_MOVE): 0:(436.26855,337.90723)
+:Sending Touch (ACTION_MOVE): 0:(426.53223,324.64746)
+:Sending Touch (ACTION_MOVE): 0:(416.92383,323.82715)
+:Sending Touch (ACTION_MOVE): 0:(406.03027,312.41113)
+:Sending Touch (ACTION_MOVE): 0:(394.81836,309.76953)
+:Sending Touch (ACTION_MOVE): 0:(394.70117,301.2754)
+:Sending Touch (ACTION_MOVE): 0:(390.3545,300.71777)
+:Sending Touch (ACTION_UP): 0:(372.77637,287.95312)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(370.0,1557.0)
+:Sending Touch (ACTION_MOVE): 0:(367.02637,1553.7666)
+:Sending Touch (ACTION_MOVE): 0:(359.3828,1550.3867)
+:Sending Touch (ACTION_MOVE): 0:(354.73242,1550.3301)
+:Sending Touch (ACTION_MOVE): 0:(347.42676,1544.3975)
+:Sending Touch (ACTION_MOVE): 0:(336.66406,1539.9082)
+:Sending Touch (ACTION_MOVE): 0:(323.8457,1539.1641)
+:Sending Touch (ACTION_MOVE): 0:(320.90332,1533.6328)
+:Sending Touch (ACTION_MOVE): 0:(317.4707,1533.4463)
+:Sending Touch (ACTION_UP): 0:(308.46973,1529.2041)
+Sleeping for 300 milliseconds
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(227.0,1579.0)
+:Sending Touch (ACTION_MOVE): 0:(228.15527,1593.3662)
+:Sending Touch (ACTION_MOVE): 0:(233.51074,1600.0)
+:Sending Touch (ACTION_UP): 0:(237.52637,1600.0)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(59.0,891.0)
+:Sending Touch (ACTION_MOVE): 0:(67.21777,896.209)
+:Sending Touch (ACTION_MOVE): 0:(68.384766,915.5)
+:Sending Touch (ACTION_MOVE): 0:(69.90527,936.21387)
+:Sending Touch (ACTION_MOVE): 0:(73.484375,949.0967)
+:Sending Touch (ACTION_MOVE): 0:(76.75,962.58984)
+:Sending Touch (ACTION_MOVE): 0:(84.265625,971.7178)
+:Sending Touch (ACTION_MOVE): 0:(84.84863,975.2715)
+:Sending Touch (ACTION_MOVE): 0:(92.21289,996.9824)
+:Sending Touch (ACTION_UP): 0:(98.24707,1006.3047)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 284    // KEYCODE_ALL_APPS
+:Sending Key (ACTION_UP): 284    // KEYCODE_ALL_APPS
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.CollectorDetailActivity } in package com.example.aplicacionvinilos
+:Sending Touch (ACTION_DOWN): 0:(189.0,1006.0)
+:Sending Touch (ACTION_UP): 0:(201.49707,990.4072)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 297    // KEYCODE_FEATURED_APP_1
+:Sending Key (ACTION_UP): 297    // KEYCODE_FEATURED_APP_1
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+    //[calendar_time:2026-11-28 20:37:54.911  system_uptime:1711416145]
+    // Sending event #900
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+    // activityResuming(com.example.aplicacionvinilos)
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(328.0,269.0)
+:Sending Touch (ACTION_UP): 0:(324.78613,268.11328)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(384.0,50.0)
+:Sending Touch (ACTION_UP): 0:(381.0879,60.609375)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(459.0,945.0)
+:Sending Touch (ACTION_MOVE): 0:(444.4121,946.1533)
+:Sending Touch (ACTION_MOVE): 0:(422.3838,949.82324)
+:Sending Touch (ACTION_MOVE): 0:(404.9707,952.47363)
+:Sending Touch (ACTION_MOVE): 0:(400.64648,953.24316)
+:Sending Touch (ACTION_MOVE): 0:(386.1328,957.58496)
+:Sending Touch (ACTION_MOVE): 0:(384.12305,957.68945)
+:Sending Touch (ACTION_MOVE): 0:(364.31543,959.7588)
+:Sending Touch (ACTION_MOVE): 0:(353.61816,960.9209)
+:Sending Touch (ACTION_UP): 0:(331.0918,963.8701)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(441.0,1264.0)
+:Sending Touch (ACTION_UP): 0:(449.21973,1271.582)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(261.0,1023.0)
+:Sending Touch (ACTION_UP): 0:(258.82324,1023.2324)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(94.0,1567.0)
+:Sending Touch (ACTION_MOVE): 0:(92.67578,1572.5596)
+:Sending Touch (ACTION_UP): 0:(82.990234,1572.7861)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(41.0,818.0)
+:Sending Touch (ACTION_UP): 0:(46.80664,826.8779)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(219.0,1419.0)
+:Sending Touch (ACTION_UP): 0:(219.25098,1412.8721)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(203.0,180.0)
+:Sending Touch (ACTION_MOVE): 0:(200.90918,179.73828)
+:Sending Touch (ACTION_MOVE): 0:(200.22656,179.17773)
+:Sending Touch (ACTION_MOVE): 0:(195.78027,177.64258)
+:Sending Touch (ACTION_MOVE): 0:(191.0586,176.08203)
+:Sending Touch (ACTION_MOVE): 0:(188.9873,174.93066)
+:Sending Touch (ACTION_UP): 0:(184.3086,174.0039)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.CollectorDetailActivity } in package com.example.aplicacionvinilos
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(81.0,13.0)
+:Sending Touch (ACTION_MOVE): 0:(87.26074,1.0488281)
+:Sending Touch (ACTION_UP): 0:(88.87988,1.0419922)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(716.0,1118.0)
+:Sending Touch (ACTION_UP): 0:(712.1289,1106.7119)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(14.0,1491.0)
+:Sending Touch (ACTION_UP): 0:(19.075195,1496.9912)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending rotation degree=1, persist=false
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(687.0,525.0)
+    // Injection Failed
+:Sending Touch (ACTION_UP): 0:(682.5293,514.6631)
+    // Injection Failed
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1094.0,521.0)
+:Sending Touch (ACTION_UP): 0:(1088.7412,524.05566)
+Sleeping for 300 milliseconds
+:Sending rotation degree=3, persist=true
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(389.0,536.0)
+:Sending Touch (ACTION_UP): 0:(392.27148,539.3584)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(290.0,295.0)
+:Sending Touch (ACTION_UP): 0:(310.7256,315.5625)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1134.0,608.0)
+:Sending Touch (ACTION_MOVE): 0:(1129.7764,610.01855)
+:Sending Touch (ACTION_MOVE): 0:(1126.5391,617.3672)
+:Sending Touch (ACTION_MOVE): 0:(1118.6133,628.5576)
+:Sending Touch (ACTION_MOVE): 0:(1117.2139,629.4238)
+:Sending Touch (ACTION_MOVE): 0:(1110.3525,640.86914)
+:Sending Touch (ACTION_MOVE): 0:(1104.4199,652.20996)
+:Sending Touch (ACTION_MOVE): 0:(1096.6943,660.2715)
+:Sending Touch (ACTION_MOVE): 0:(1090.7354,671.042)
+:Sending Touch (ACTION_UP): 0:(1087.2617,675.80566)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(12.0,240.0)
+:Sending Touch (ACTION_UP): 0:(21.211914,235.72266)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending rotation degree=3, persist=false
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(835.0,515.0)
+:Sending Touch (ACTION_MOVE): 0:(834.0332,515.1748)
+:Sending Touch (ACTION_MOVE): 0:(819.4414,521.5303)
+:Sending Touch (ACTION_MOVE): 0:(818.20215,524.376)
+:Sending Touch (ACTION_MOVE): 0:(811.19336,531.16797)
+:Sending Touch (ACTION_MOVE): 0:(808.66895,533.4629)
+:Sending Touch (ACTION_UP): 0:(796.8613,539.66895)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1541.0,304.0)
+    // Injection Failed
+:Sending Touch (ACTION_UP): 0:(1547.1729,308.05566)
+    // Injection Failed
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 189    // KEYCODE_BUTTON_2
+:Sending Key (ACTION_UP): 189    // KEYCODE_BUTTON_2
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1511.0,664.0)
+:Sending Touch (ACTION_UP): 0:(1514.248,663.5322)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 65    // KEYCODE_ENVELOPE
+    // Rejecting start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.hihonor.email/com.android.email.activity.Welcome } in package com.hihonor.email
+:Sending Key (ACTION_UP): 65    // KEYCODE_ENVELOPE
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(980.0,493.0)
+:Sending Touch (ACTION_UP): 0:(977.8203,492.72266)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(975.0,622.0)
+    //[calendar_time:2026-11-28 20:38:07.436  system_uptime:1711428670]
+    // Sending event #1000
+:Sending Touch (ACTION_MOVE): 0:(992.12305,622.5322)
+:Sending Touch (ACTION_MOVE): 0:(994.4873,623.3262)
+:Sending Touch (ACTION_MOVE): 0:(1006.17676,623.61816)
+:Sending Touch (ACTION_MOVE): 0:(1019.44434,625.02637)
+:Sending Touch (ACTION_MOVE): 0:(1034.3027,626.6162)
+:Sending Touch (ACTION_UP): 0:(1039.4453,626.7539)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending rotation degree=0, persist=false
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(34.0,950.0)
+:Sending Touch (ACTION_UP): 0:(28.120117,952.583)
+Sleeping for 300 milliseconds
+:Sending rotation degree=0, persist=false
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(401.0,1242.0)
+:Sending Touch (ACTION_UP): 0:(402.4043,1258.9795)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.AlbumListActivity } in package com.example.aplicacionvinilos
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Key (ACTION_DOWN): 85    // KEYCODE_MEDIA_PLAY_PAUSE
+:Sending Key (ACTION_UP): 85    // KEYCODE_MEDIA_PLAY_PAUSE
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(176.0,492.0)
+:Sending Touch (ACTION_UP): 0:(185.65527,491.29297)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.AlbumDetailActivity } in package com.example.aplicacionvinilos
+:Sending Touch (ACTION_DOWN): 0:(374.0,345.0)
+    // Injection Failed
+:Sending Touch (ACTION_UP): 0:(367.22852,345.88672)
+    // Injection Failed
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(214.0,578.0)
+:Sending Touch (ACTION_MOVE): 0:(213.29102,583.82227)
+:Sending Touch (ACTION_MOVE): 0:(212.77246,587.9297)
+:Sending Touch (ACTION_UP): 0:(212.73828,591.61816)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(435.0,751.0)
+:Sending Touch (ACTION_MOVE): 0:(432.0205,755.8213)
+:Sending Touch (ACTION_UP): 0:(429.2129,759.95215)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(458.0,1272.0)
+:Sending Touch (ACTION_UP): 0:(452.20215,1274.1357)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(651.0,487.0)
+:Sending Touch (ACTION_MOVE): 0:(660.14453,483.1963)
+:Sending Touch (ACTION_MOVE): 0:(670.3379,479.78125)
+:Sending Touch (ACTION_MOVE): 0:(680.96094,474.8545)
+:Sending Touch (ACTION_UP): 0:(689.2383,460.42773)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(413.0,92.0)
+:Sending Touch (ACTION_UP): 0:(404.04883,93.48535)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(680.0,417.0)
+:Sending Touch (ACTION_UP): 0:(672.8594,409.54688)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(340.0,738.0)
+:Sending Touch (ACTION_MOVE): 0:(344.97852,749.1719)
+:Sending Touch (ACTION_MOVE): 0:(349.34668,759.3076)
+:Sending Touch (ACTION_MOVE): 0:(352.4375,765.61426)
+:Sending Touch (ACTION_MOVE): 0:(352.90332,765.7549)
+:Sending Touch (ACTION_MOVE): 0:(358.1963,773.07227)
+:Sending Touch (ACTION_UP): 0:(366.67188,783.65625)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(715.0,125.0)
+:Sending Touch (ACTION_UP): 0:(717.71484,126.27051)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(417.0,469.0)
+:Sending Touch (ACTION_UP): 0:(419.10742,469.27637)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(359.0,1410.0)
+:Sending Touch (ACTION_UP): 0:(348.51465,1408.624)
+Sleeping for 300 milliseconds
+:Sending rotation degree=0, persist=false
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(145.0,886.0)
+:Sending Touch (ACTION_UP): 0:(145.87402,886.44434)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(696.0,268.0)
+:Sending Touch (ACTION_MOVE): 0:(680.6699,279.33203)
+:Sending Touch (ACTION_MOVE): 0:(671.7412,292.32812)
+:Sending Touch (ACTION_MOVE): 0:(655.11816,299.02344)
+:Sending Touch (ACTION_MOVE): 0:(644.8506,314.76074)
+:Sending Touch (ACTION_MOVE): 0:(638.64844,336.90234)
+:Sending Touch (ACTION_UP): 0:(636.6924,343.3994)
+Sleeping for 300 milliseconds
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Touch (ACTION_DOWN): 0:(165.0,652.0)
+:Sending Touch (ACTION_UP): 0:(173.58398,671.3838)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.AlbumDetailActivity } in package com.example.aplicacionvinilos
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(611.0,622.0)
+:Sending Touch (ACTION_UP): 0:(616.1416,635.7803)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(695.0,1314.0)
+:Sending Touch (ACTION_MOVE): 0:(687.0029,1318.0498)
+:Sending Touch (ACTION_MOVE): 0:(678.89746,1338.4072)
+:Sending Touch (ACTION_MOVE): 0:(672.27734,1352.4756)
+:Sending Touch (ACTION_MOVE): 0:(667.042,1362.1973)
+:Sending Touch (ACTION_MOVE): 0:(657.5654,1377.3643)
+:Sending Touch (ACTION_MOVE): 0:(657.22754,1382.8037)
+:Sending Touch (ACTION_MOVE): 0:(649.58203,1398.9932)
+:Sending Touch (ACTION_MOVE): 0:(646.30273,1399.5479)
+:Sending Touch (ACTION_UP): 0:(640.86035,1419.0586)
+Sleeping for 300 milliseconds
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Key (ACTION_DOWN): 233    // KEYCODE_TV_TELETEXT
+:Sending Key (ACTION_UP): 233    // KEYCODE_TV_TELETEXT
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(706.0,1480.0)
+:Sending Touch (ACTION_UP): 0:(720.0,1498.2822)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Touch (ACTION_DOWN): 0:(318.0,475.0)
+:Sending Touch (ACTION_MOVE): 0:(308.2998,470.00488)
+:Sending Touch (ACTION_MOVE): 0:(307.46875,463.8955)
+:Sending Touch (ACTION_MOVE): 0:(303.4375,459.88965)
+:Sending Touch (ACTION_UP): 0:(300.54004,453.5078)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(294.0,57.0)
+:Sending Touch (ACTION_UP): 0:(301.97754,48.092773)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+    //[calendar_time:2026-11-28 20:38:18.923  system_uptime:1711440157]
+    // Sending event #1100
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(589.0,1469.0)
+:Sending Touch (ACTION_UP): 0:(603.6572,1468.792)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(251.0,980.0)
+:Sending Touch (ACTION_MOVE): 0:(256.94727,968.2471)
+:Sending Touch (ACTION_MOVE): 0:(258.18262,961.8965)
+:Sending Touch (ACTION_MOVE): 0:(262.38574,958.1904)
+:Sending Touch (ACTION_MOVE): 0:(266.10547,950.71484)
+:Sending Touch (ACTION_MOVE): 0:(267.833,940.2324)
+:Sending Touch (ACTION_MOVE): 0:(272.0371,935.251)
+:Sending Touch (ACTION_MOVE): 0:(280.3506,927.6367)
+:Sending Touch (ACTION_MOVE): 0:(283.89648,914.71387)
+:Sending Touch (ACTION_MOVE): 0:(284.51758,907.2041)
+:Sending Touch (ACTION_UP): 0:(290.95117,899.66406)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(546.0,398.0)
+:Sending Touch (ACTION_UP): 0:(555.0547,397.35645)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 29    // KEYCODE_A
+:Sending Key (ACTION_UP): 29    // KEYCODE_A
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(378.0,320.0)
+:Sending Touch (ACTION_MOVE): 0:(377.44727,325.56934)
+:Sending Touch (ACTION_MOVE): 0:(376.9209,342.8457)
+:Sending Touch (ACTION_MOVE): 0:(376.2998,344.77734)
+:Sending Touch (ACTION_MOVE): 0:(375.5039,360.81934)
+:Sending Touch (ACTION_MOVE): 0:(374.36035,371.53027)
+:Sending Touch (ACTION_UP): 0:(373.99316,373.36328)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(265.0,142.0)
+:Sending Touch (ACTION_UP): 0:(265.26172,151.64746)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(133.0,776.0)
+:Sending Touch (ACTION_UP): 0:(121.68848,762.96484)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(179.0,893.0)
+:Sending Touch (ACTION_MOVE): 0:(184.65918,893.875)
+:Sending Touch (ACTION_MOVE): 0:(193.80176,894.24414)
+:Sending Touch (ACTION_MOVE): 0:(204.61133,895.1406)
+:Sending Touch (ACTION_MOVE): 0:(208.74219,895.416)
+:Sending Touch (ACTION_UP): 0:(214.93848,895.9365)
+Sleeping for 300 milliseconds
+:Sending rotation degree=2, persist=false
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(297.0,562.0)
+:Sending Touch (ACTION_UP): 0:(295.73145,559.8994)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(108.0,950.0)
+:Sending Touch (ACTION_UP): 0:(113.83203,949.48535)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(78.0,143.0)
+:Sending Touch (ACTION_UP): 0:(80.61621,142.05664)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(393.0,1336.0)
+:Sending Touch (ACTION_UP): 0:(398.7959,1345.0869)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(534.0,650.0)
+:Sending Touch (ACTION_UP): 0:(548.1406,651.9541)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 151    // KEYCODE_NUMPAD_7
+:Sending Key (ACTION_UP): 151    // KEYCODE_NUMPAD_7
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(84.0,1325.0)
+:Sending Touch (ACTION_UP): 0:(84.240234,1323.085)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(331.0,153.0)
+:Sending Touch (ACTION_UP): 0:(323.09375,144.58984)
+Sleeping for 300 milliseconds
+:Sending rotation degree=3, persist=true
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 188    // KEYCODE_BUTTON_1
+:Sending Key (ACTION_UP): 188    // KEYCODE_BUTTON_1
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(430.0,529.0)
+:Sending Touch (ACTION_UP): 0:(427.59375,529.24805)
+Sleeping for 300 milliseconds
+:Sending rotation degree=1, persist=true
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(861.0,675.0)
+:Sending Touch (ACTION_UP): 0:(863.07324,681.9365)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(853.0,663.0)
+:Sending Touch (ACTION_UP): 0:(847.2998,652.0967)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1515.0,386.0)
+:Sending Touch (ACTION_UP): 0:(1522.3721,386.0088)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(149.0,45.0)
+:Sending Touch (ACTION_UP): 0:(132.10547,51.26367)
+Sleeping for 300 milliseconds
+:Sending rotation degree=3, persist=false
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 129    // KEYCODE_MEDIA_EJECT
+:Sending Key (ACTION_UP): 129    // KEYCODE_MEDIA_EJECT
+Sleeping for 300 milliseconds
+:Sending rotation degree=1, persist=false
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(597.0,330.0)
+:Sending Touch (ACTION_UP): 0:(589.4336,326.52246)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(170.0,440.0)
+:Sending Touch (ACTION_MOVE): 0:(186.19922,438.958)
+:Sending Touch (ACTION_MOVE): 0:(205.14648,437.73242)
+:Sending Touch (ACTION_MOVE): 0:(215.98633,435.37695)
+:Sending Touch (ACTION_UP): 0:(223.38086,433.875)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 180    // KEYCODE_STB_INPUT
+:Sending Key (ACTION_UP): 180    // KEYCODE_STB_INPUT
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(618.0,78.0)
+:Sending Touch (ACTION_UP): 0:(605.16016,95.572266)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1508.0,567.0)
+:Sending Touch (ACTION_UP): 0:(1509.6582,581.5381)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(897.0,197.0)
+:Sending Touch (ACTION_MOVE): 0:(893.68945,202.65918)
+:Sending Touch (ACTION_MOVE): 0:(890.61816,212.77539)
+:Sending Touch (ACTION_MOVE): 0:(887.03906,228.3164)
+:Sending Touch (ACTION_MOVE): 0:(884.8721,232.96289)
+:Sending Touch (ACTION_MOVE): 0:(883.2783,252.49902)
+:Sending Touch (ACTION_UP): 0:(882.6172,262.0918)
+    //[calendar_time:2026-11-28 20:38:31.740  system_uptime:1711452979]
+    // Sending event #1200
+Sleeping for 300 milliseconds
+    //[calendar_time:2026-11-28 20:38:32.046  system_uptime:1711453280]
+    // Sending event #1200
+:Sending Touch (ACTION_DOWN): 0:(410.0,362.0)
+:Sending Touch (ACTION_UP): 0:(409.89453,360.4912)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(907.0,499.0)
+:Sending Touch (ACTION_UP): 0:(909.3242,493.92578)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1511.0,507.0)
+:Sending Touch (ACTION_UP): 0:(1500.04,499.9756)
+Sleeping for 300 milliseconds
+:Sending rotation degree=1, persist=true
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(628.0,671.0)
+:Sending Touch (ACTION_MOVE): 0:(646.3096,670.57324)
+:Sending Touch (ACTION_MOVE): 0:(650.6377,668.25977)
+:Sending Touch (ACTION_UP): 0:(661.17676,661.97363)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1464.0,302.0)
+:Sending Touch (ACTION_UP): 0:(1464.2051,294.01562)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1584.0,93.0)
+:Sending Touch (ACTION_UP): 0:(1577.9824,93.1416)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(309.0,575.0)
+:Sending Touch (ACTION_UP): 0:(311.28418,574.20703)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(924.0,15.0)
+:Sending Touch (ACTION_UP): 0:(923.0713,11.037109)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1046.0,370.0)
+:Sending Touch (ACTION_UP): 0:(1053.5771,375.2793)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1319.0,575.0)
+:Sending Touch (ACTION_UP): 0:(1319.9258,574.3633)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(295.0,639.0)
+:Sending Touch (ACTION_UP): 0:(294.22363,625.4844)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(244.0,114.0)
+:Sending Touch (ACTION_UP): 0:(242.72852,122.427734)
+Sleeping for 300 milliseconds
+:Sending rotation degree=3, persist=true
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(248.0,663.0)
+:Sending Touch (ACTION_UP): 0:(247.79004,662.21387)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1484.0,97.0)
+:Sending Touch (ACTION_MOVE): 0:(1484.6543,103.33887)
+:Sending Touch (ACTION_MOVE): 0:(1487.041,109.09766)
+:Sending Touch (ACTION_MOVE): 0:(1491.1162,123.21484)
+:Sending Touch (ACTION_MOVE): 0:(1491.5322,136.53027)
+:Sending Touch (ACTION_MOVE): 0:(1495.9023,156.11719)
+:Sending Touch (ACTION_MOVE): 0:(1499.04,168.86426)
+:Sending Touch (ACTION_MOVE): 0:(1503.9541,183.01758)
+:Sending Touch (ACTION_MOVE): 0:(1506.1973,201.21387)
+:Sending Touch (ACTION_UP): 0:(1507.7451,214.46875)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(851.0,242.0)
+:Sending Touch (ACTION_UP): 0:(847.40625,248.85645)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(435.0,390.0)
+:Sending Touch (ACTION_UP): 0:(422.44922,377.85156)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1463.0,424.0)
+:Sending Touch (ACTION_UP): 0:(1467.0479,423.88477)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.AlbumListActivity } in package com.example.aplicacionvinilos
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Touch (ACTION_DOWN): 0:(1036.0,402.0)
+:Sending Touch (ACTION_UP): 0:(1041.1973,399.48926)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1536.0,165.0)
+    // Injection Failed
+:Sending Touch (ACTION_UP): 0:(1537.5723,147.32617)
+    // Injection Failed
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(972.0,431.0)
+:Sending Touch (ACTION_MOVE): 0:(975.0117,418.85254)
+:Sending Touch (ACTION_MOVE): 0:(975.7627,416.93555)
+:Sending Touch (ACTION_MOVE): 0:(983.5078,402.80273)
+:Sending Touch (ACTION_UP): 0:(985.5547,393.33398)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(541.0,253.0)
+:Sending Touch (ACTION_MOVE): 0:(543.7217,247.52246)
+:Sending Touch (ACTION_UP): 0:(545.56445,244.57715)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1340.0,205.0)
+:Sending Touch (ACTION_UP): 0:(1352.1035,205.67578)
+Sleeping for 300 milliseconds
+:Sending rotation degree=0, persist=false
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(20.0,774.0)
+:Sending Touch (ACTION_UP): 0:(19.604492,763.3545)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(223.0,631.0)
+:Sending Touch (ACTION_UP): 0:(231.63184,628.0957)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.AlbumDetailActivity } in package com.example.aplicacionvinilos
+:Sending Touch (ACTION_DOWN): 0:(221.0,653.0)
+    // Injection Failed
+:Sending Touch (ACTION_UP): 0:(213.99512,656.93945)
+    // Injection Failed
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(541.0,722.0)
+:Sending Touch (ACTION_UP): 0:(530.7969,731.88965)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(241.0,1094.0)
+:Sending Touch (ACTION_UP): 0:(225.73438,1095.2363)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(290.0,1160.0)
+:Sending Touch (ACTION_UP): 0:(280.40918,1154.7871)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(449.0,1590.0)
+:Sending Touch (ACTION_UP): 0:(445.41992,1585.4482)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.CollectorListActivity } in package com.example.aplicacionvinilos
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Touch (ACTION_DOWN): 0:(215.0,989.0)
+:Sending Touch (ACTION_MOVE): 0:(222.09863,983.9629)
+:Sending Touch (ACTION_MOVE): 0:(229.73145,976.3164)
+:Sending Touch (ACTION_MOVE): 0:(241.87793,967.3926)
+:Sending Touch (ACTION_MOVE): 0:(251.89258,957.81934)
+:Sending Touch (ACTION_UP): 0:(256.06445,954.874)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(535.0,1487.0)
+:Sending Touch (ACTION_UP): 0:(545.2344,1499.7363)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Touch (ACTION_DOWN): 0:(58.0,1128.0)
+:Sending Touch (ACTION_UP): 0:(46.674805,1120.8086)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 148    // KEYCODE_NUMPAD_4
+:Sending Key (ACTION_UP): 148    // KEYCODE_NUMPAD_4
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(151.0,511.0)
+:Sending Touch (ACTION_MOVE): 0:(150.71289,521.10547)
+    //[calendar_time:2026-11-28 20:38:45.575  system_uptime:1711466810]
+    // Sending event #1300
+:Sending Touch (ACTION_UP): 0:(147.66406,538.6299)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(690.0,575.0)
+:Sending Touch (ACTION_UP): 0:(692.07324,578.2988)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(6.0,654.0)
+:Sending Touch (ACTION_MOVE): 0:(12.40918,656.16406)
+:Sending Touch (ACTION_MOVE): 0:(15.489258,657.7998)
+:Sending Touch (ACTION_UP): 0:(23.091797,658.5596)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(151.0,1157.0)
+:Sending Touch (ACTION_UP): 0:(144.0293,1170.0957)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.AlbumListActivity } in package com.example.aplicacionvinilos
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Touch (ACTION_DOWN): 0:(669.0,1245.0)
+:Sending Touch (ACTION_UP): 0:(668.20215,1239.96)
+Sleeping for 300 milliseconds
+:Sending rotation degree=1, persist=false
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(120.0,406.0)
+:Sending Touch (ACTION_UP): 0:(119.97656,404.65332)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1128.0,584.0)
+:Sending Touch (ACTION_MOVE): 0:(1134.1426,585.9961)
+:Sending Touch (ACTION_UP): 0:(1138.0391,605.6572)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 278    // KEYCODE_COPY
+:Sending Key (ACTION_UP): 278    // KEYCODE_COPY
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 259    // KEYCODE_HELP
+:Sending Key (ACTION_UP): 259    // KEYCODE_HELP
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1273.0,532.0)
+:Sending Touch (ACTION_UP): 0:(1268.7578,538.625)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.AlbumDetailActivity } in package com.example.aplicacionvinilos
+:Sending rotation degree=1, persist=false
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(656.0,499.0)
+:Sending Touch (ACTION_MOVE): 0:(663.75684,516.68066)
+:Sending Touch (ACTION_MOVE): 0:(672.3467,534.4375)
+:Sending Touch (ACTION_MOVE): 0:(673.499,540.7676)
+:Sending Touch (ACTION_MOVE): 0:(684.6885,548.83105)
+:Sending Touch (ACTION_MOVE): 0:(697.7207,551.2041)
+:Sending Touch (ACTION_MOVE): 0:(700.49023,570.06934)
+:Sending Touch (ACTION_UP): 0:(701.5303,579.73926)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(483.0,12.0)
+:Sending Touch (ACTION_UP): 0:(485.92676,20.74707)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(463.0,364.0)
+:Sending Touch (ACTION_UP): 0:(447.84277,373.46582)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(261.0,628.0)
+:Sending Touch (ACTION_UP): 0:(278.86914,621.04395)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(983.0,326.0)
+:Sending Touch (ACTION_UP): 0:(992.4287,323.4834)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(537.0,444.0)
+:Sending Touch (ACTION_UP): 0:(540.75,455.88867)
+Sleeping for 300 milliseconds
+:Sending rotation degree=1, persist=false
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1082.0,350.0)
+:Sending Touch (ACTION_UP): 0:(1092.2793,340.083)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1053.0,73.0)
+:Sending Touch (ACTION_UP): 0:(1063.7686,68.24512)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(374.0,77.0)
+:Sending Touch (ACTION_UP): 0:(373.47168,60.88086)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(529.0,539.0)
+:Sending Touch (ACTION_MOVE): 0:(543.49023,530.75684)
+:Sending Touch (ACTION_MOVE): 0:(555.63086,524.63184)
+:Sending Touch (ACTION_MOVE): 0:(560.66406,516.2207)
+:Sending Touch (ACTION_UP): 0:(573.10254,512.251)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(360.0,299.0)
+:Sending Touch (ACTION_UP): 0:(359.3457,308.57422)
+Sleeping for 300 milliseconds
+:Sending rotation degree=2, persist=true
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(518.0,849.0)
+    // Injection Failed
+:Sending Touch (ACTION_UP): 0:(515.63965,844.2988)
+    // Injection Failed
+Sleeping for 300 milliseconds
+:Sending rotation degree=1, persist=true
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(365.0,519.0)
+:Sending Touch (ACTION_MOVE): 0:(385.88574,509.68652)
+:Sending Touch (ACTION_MOVE): 0:(408.4873,506.5371)
+:Sending Touch (ACTION_MOVE): 0:(422.8037,499.75586)
+:Sending Touch (ACTION_UP): 0:(437.5205,493.70117)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1474.0,370.0)
+:Sending Touch (ACTION_UP): 0:(1479.8428,354.14746)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 59    // KEYCODE_SHIFT_LEFT
+:Sending Key (ACTION_UP): 59    // KEYCODE_SHIFT_LEFT
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1135.0,254.0)
+:Sending Touch (ACTION_UP): 0:(1155.4805,246.3086)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1411.0,347.0)
+:Sending Touch (ACTION_UP): 0:(1429.5664,346.10547)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1559.0,268.0)
+    //[calendar_time:2026-11-28 20:39:00.328  system_uptime:1711481562]
+    // Sending event #1400
+:Sending Touch (ACTION_UP): 0:(1558.2705,266.4873)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1029.0,56.0)
+:Sending Touch (ACTION_UP): 0:(1036.8643,50.785156)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(87.0,67.0)
+:Sending Touch (ACTION_UP): 0:(89.50293,61.359375)
+Sleeping for 300 milliseconds
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Touch (ACTION_DOWN): 0:(931.0,646.0)
+:Sending Touch (ACTION_UP): 0:(931.71875,639.2246)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1399.0,356.0)
+:Sending Touch (ACTION_UP): 0:(1403.876,356.96094)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1227.0,310.0)
+:Sending Touch (ACTION_MOVE): 0:(1223.6621,309.96777)
+:Sending Touch (ACTION_MOVE): 0:(1212.9404,309.85645)
+:Sending Touch (ACTION_MOVE): 0:(1200.0918,309.7256)
+:Sending Touch (ACTION_MOVE): 0:(1191.3291,309.69922)
+:Sending Touch (ACTION_MOVE): 0:(1181.915,309.6455)
+:Sending Touch (ACTION_MOVE): 0:(1176.5947,309.5371)
+:Sending Touch (ACTION_MOVE): 0:(1163.2041,309.292)
+:Sending Touch (ACTION_UP): 0:(1155.6582,309.0713)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1119.0,47.0)
+:Sending Touch (ACTION_UP): 0:(1118.8145,42.61621)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(378.0,198.0)
+:Sending Touch (ACTION_UP): 0:(375.4043,194.08203)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1587.0,392.0)
+:Sending Touch (ACTION_UP): 0:(1593.5234,395.0957)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending rotation degree=2, persist=false
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(105.0,1463.0)
+:Sending Touch (ACTION_UP): 0:(109.75391,1456.7295)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending rotation degree=1, persist=false
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1494.0,118.0)
+:Sending Touch (ACTION_UP): 0:(1492.0557,117.71289)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(975.0,339.0)
+:Sending Touch (ACTION_MOVE): 0:(975.4619,352.3291)
+:Sending Touch (ACTION_MOVE): 0:(979.3164,354.59766)
+:Sending Touch (ACTION_MOVE): 0:(980.51074,366.7959)
+:Sending Touch (ACTION_MOVE): 0:(982.4082,375.5078)
+:Sending Touch (ACTION_UP): 0:(984.2031,389.88574)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(417.0,114.0)
+:Sending Touch (ACTION_UP): 0:(407.37305,113.70996)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1031.0,493.0)
+:Sending Touch (ACTION_UP): 0:(1009.1113,476.43262)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1341.0,579.0)
+:Sending Touch (ACTION_MOVE): 0:(1340.998,570.79395)
+:Sending Touch (ACTION_MOVE): 0:(1340.9961,569.375)
+:Sending Touch (ACTION_MOVE): 0:(1340.9941,554.4121)
+:Sending Touch (ACTION_MOVE): 0:(1340.9922,536.8125)
+:Sending Touch (ACTION_MOVE): 0:(1340.9912,532.27637)
+:Sending Touch (ACTION_UP): 0:(1340.9912,520.4492)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(137.0,632.0)
+:Sending Touch (ACTION_UP): 0:(137.29199,628.751)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(163.0,461.0)
+:Sending Touch (ACTION_MOVE): 0:(177.26367,456.0752)
+:Sending Touch (ACTION_MOVE): 0:(190.89355,447.6338)
+:Sending Touch (ACTION_MOVE): 0:(198.57422,440.62793)
+:Sending Touch (ACTION_MOVE): 0:(209.6416,435.05664)
+:Sending Touch (ACTION_MOVE): 0:(217.83887,428.4375)
+:Sending Touch (ACTION_MOVE): 0:(230.48145,423.79102)
+:Sending Touch (ACTION_MOVE): 0:(233.32031,418.59766)
+:Sending Touch (ACTION_UP): 0:(247.7998,411.84473)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(899.0,655.0)
+:Sending Touch (ACTION_UP): 0:(892.1123,662.6338)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(559.0,57.0)
+:Sending Touch (ACTION_UP): 0:(545.53516,54.838867)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(592.0,142.0)
+:Sending Touch (ACTION_UP): 0:(588.1201,145.93457)
+Sleeping for 300 milliseconds
+:Sending rotation degree=1, persist=true
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1034.0,46.0)
+:Sending Touch (ACTION_UP): 0:(1011.27734,43.152344)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1215.0,398.0)
+:Sending Touch (ACTION_UP): 0:(1214.5176,396.542)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1338.0,438.0)
+    //[calendar_time:2026-11-28 20:39:13.554  system_uptime:1711494788]
+    // Sending event #1500
+:Sending Touch (ACTION_UP): 0:(1342.3037,439.00488)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(780.0,590.0)
+:Sending Touch (ACTION_UP): 0:(772.2754,590.1621)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1453.0,200.0)
+:Sending Touch (ACTION_UP): 0:(1465.1807,194.72168)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1417.0,231.0)
+:Sending Touch (ACTION_UP): 0:(1404.5537,234.98242)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(674.0,337.0)
+:Sending Touch (ACTION_UP): 0:(668.61914,343.0957)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1412.0,287.0)
+:Sending Touch (ACTION_MOVE): 0:(1409.4082,288.54785)
+:Sending Touch (ACTION_MOVE): 0:(1406.6572,289.39258)
+:Sending Touch (ACTION_MOVE): 0:(1396.9424,291.39258)
+:Sending Touch (ACTION_MOVE): 0:(1394.581,292.97168)
+:Sending Touch (ACTION_MOVE): 0:(1390.3691,295.28223)
+:Sending Touch (ACTION_MOVE): 0:(1380.748,298.15234)
+:Sending Touch (ACTION_UP): 0:(1365.7559,301.06445)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(369.0,462.0)
+:Sending Touch (ACTION_MOVE): 0:(368.4463,464.70703)
+:Sending Touch (ACTION_MOVE): 0:(347.7373,467.3086)
+:Sending Touch (ACTION_MOVE): 0:(345.70996,469.3506)
+:Sending Touch (ACTION_MOVE): 0:(337.31445,471.83105)
+:Sending Touch (ACTION_MOVE): 0:(327.7373,472.51562)
+:Sending Touch (ACTION_MOVE): 0:(310.74707,472.5254)
+:Sending Touch (ACTION_MOVE): 0:(288.2588,475.43066)
+:Sending Touch (ACTION_MOVE): 0:(283.6211,478.63477)
+:Sending Touch (ACTION_MOVE): 0:(276.42383,480.87988)
+:Sending Touch (ACTION_UP): 0:(259.86914,483.583)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(70.0,244.0)
+:Sending Touch (ACTION_MOVE): 0:(52.782227,235.50977)
+:Sending Touch (ACTION_MOVE): 0:(32.052734,221.80762)
+:Sending Touch (ACTION_MOVE): 0:(30.413086,213.45703)
+:Sending Touch (ACTION_MOVE): 0:(10.832031,207.72168)
+:Sending Touch (ACTION_MOVE): 0:(2.7226562,207.52344)
+:Sending Touch (ACTION_MOVE): 0:(0.0,201.65332)
+:Sending Touch (ACTION_UP): 0:(0.0,199.11133)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1080.0,285.0)
+:Sending Touch (ACTION_MOVE): 0:(1083.1182,284.9453)
+:Sending Touch (ACTION_UP): 0:(1091.915,278.71777)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(232.0,293.0)
+:Sending Touch (ACTION_UP): 0:(231.85156,303.29395)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(10.0,433.0)
+:Sending Touch (ACTION_MOVE): 0:(23.151367,433.4004)
+:Sending Touch (ACTION_MOVE): 0:(26.373047,433.4619)
+:Sending Touch (ACTION_MOVE): 0:(41.57129,434.18457)
+:Sending Touch (ACTION_MOVE): 0:(53.393555,435.32715)
+:Sending Touch (ACTION_MOVE): 0:(60.82715,435.9414)
+:Sending Touch (ACTION_UP): 0:(73.09863,436.13184)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(391.0,422.0)
+:Sending Touch (ACTION_MOVE): 0:(384.54883,426.0791)
+:Sending Touch (ACTION_MOVE): 0:(366.8203,428.23047)
+:Sending Touch (ACTION_UP): 0:(347.917,442.96777)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(521.0,619.0)
+:Sending Touch (ACTION_UP): 0:(506.86914,617.75684)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(962.0,438.0)
+:Sending Touch (ACTION_UP): 0:(964.4004,432.32617)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1586.0,577.0)
+:Sending Touch (ACTION_UP): 0:(1588.1045,574.6279)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(442.0,352.0)
+:Sending Touch (ACTION_MOVE): 0:(441.5664,357.81934)
+:Sending Touch (ACTION_MOVE): 0:(440.07715,360.25)
+:Sending Touch (ACTION_MOVE): 0:(438.98633,371.1953)
+:Sending Touch (ACTION_MOVE): 0:(438.85645,382.55762)
+:Sending Touch (ACTION_MOVE): 0:(438.42285,387.67676)
+:Sending Touch (ACTION_UP): 0:(437.59277,391.20508)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(501.0,151.0)
+:Sending Touch (ACTION_UP): 0:(494.02637,163.63281)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(617.0,502.0)
+:Sending Touch (ACTION_UP): 0:(621.00586,502.49316)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1506.0,671.0)
+:Sending Touch (ACTION_MOVE): 0:(1504.4775,667.46484)
+:Sending Touch (ACTION_UP): 0:(1486.751,664.0537)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(249.0,292.0)
+:Sending Touch (ACTION_UP): 0:(248.89062,289.958)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(548.0,715.0)
+:Sending Touch (ACTION_UP): 0:(560.0303,714.88184)
+    //[calendar_time:2026-11-28 20:39:23.879  system_uptime:1711505113]
+    // Sending event #1600
+Sleeping for 300 milliseconds
+    // activityResuming(com.example.aplicacionvinilos)
+    //[calendar_time:2026-11-28 20:39:24.180  system_uptime:1711505414]
+    // Sending event #1600
+:Sending Touch (ACTION_DOWN): 0:(1521.0,666.0)
+:Sending Touch (ACTION_UP): 0:(1505.0605,675.124)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(721.0,258.0)
+:Sending Touch (ACTION_MOVE): 0:(714.0342,258.95996)
+:Sending Touch (ACTION_MOVE): 0:(690.56934,259.86914)
+:Sending Touch (ACTION_MOVE): 0:(668.0713,260.4541)
+:Sending Touch (ACTION_MOVE): 0:(649.66016,261.3623)
+:Sending Touch (ACTION_MOVE): 0:(648.93066,261.7412)
+:Sending Touch (ACTION_MOVE): 0:(646.95605,262.3838)
+:Sending Touch (ACTION_MOVE): 0:(644.3008,263.3506)
+:Sending Touch (ACTION_MOVE): 0:(630.25,263.94922)
+:Sending Touch (ACTION_MOVE): 0:(630.1709,264.67676)
+:Sending Touch (ACTION_UP): 0:(615.5547,264.99023)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.AlbumDetailActivity } in package com.example.aplicacionvinilos
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1107.0,341.0)
+:Sending Touch (ACTION_MOVE): 0:(1107.2324,334.4043)
+:Sending Touch (ACTION_UP): 0:(1109.1572,327.86133)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(361.0,535.0)
+:Sending Touch (ACTION_UP): 0:(374.95703,538.3125)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 313    // KEYCODE_MACRO_1
+:Sending Key (ACTION_UP): 313    // KEYCODE_MACRO_1
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(163.0,278.0)
+:Sending Touch (ACTION_UP): 0:(163.42383,279.53613)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(825.0,392.0)
+:Sending Touch (ACTION_UP): 0:(830.8281,376.50195)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Key (ACTION_DOWN): 22    // KEYCODE_DPAD_RIGHT
+:Sending Key (ACTION_UP): 22    // KEYCODE_DPAD_RIGHT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1250.0,359.0)
+:Sending Touch (ACTION_UP): 0:(1261.166,364.21777)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.AlbumDetailActivity } in package com.example.aplicacionvinilos
+:Sending Key (ACTION_DOWN): 267    // KEYCODE_STEM_3
+:Sending Key (ACTION_UP): 267    // KEYCODE_STEM_3
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1534.0,299.0)
+:Sending Touch (ACTION_UP): 0:(1522.9932,298.66113)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1053.0,388.0)
+:Sending Touch (ACTION_MOVE): 0:(1060.1846,385.75586)
+:Sending Touch (ACTION_MOVE): 0:(1060.6953,385.5293)
+:Sending Touch (ACTION_UP): 0:(1069.0986,383.20605)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(841.0,433.0)
+:Sending Touch (ACTION_UP): 0:(843.8838,420.82715)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(156.0,167.0)
+:Sending Touch (ACTION_MOVE): 0:(140.79883,163.89551)
+:Sending Touch (ACTION_MOVE): 0:(130.68164,162.1123)
+:Sending Touch (ACTION_MOVE): 0:(123.84961,161.66406)
+:Sending Touch (ACTION_MOVE): 0:(115.8457,160.08008)
+:Sending Touch (ACTION_MOVE): 0:(101.262695,158.27246)
+:Sending Touch (ACTION_UP): 0:(92.30957,154.30762)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(163.0,294.0)
+:Sending Touch (ACTION_MOVE): 0:(163.96875,283.50977)
+:Sending Touch (ACTION_UP): 0:(164.94434,270.12012)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(950.0,682.0)
+:Sending Touch (ACTION_UP): 0:(950.9512,690.6299)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.CollectorListActivity } in package com.example.aplicacionvinilos
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Touch (ACTION_DOWN): 0:(138.0,558.0)
+:Sending Touch (ACTION_UP): 0:(129.90332,557.4912)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(269.0,0.0)
+:Sending Touch (ACTION_UP): 0:(274.1621,0.9794922)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(323.0,610.0)
+:Sending Touch (ACTION_UP): 0:(322.7373,614.1338)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(710.0,388.0)
+:Sending Touch (ACTION_UP): 0:(704.167,385.52344)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1484.0,36.0)
+:Sending Touch (ACTION_UP): 0:(1503.8643,44.70508)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1004.0,162.0)
+:Sending Touch (ACTION_UP): 0:(1019.77734,162.13574)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1373.0,526.0)
+:Sending Touch (ACTION_MOVE): 0:(1373.085,527.1699)
+:Sending Touch (ACTION_MOVE): 0:(1373.169,533.3457)
+:Sending Touch (ACTION_UP): 0:(1373.3037,536.9541)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.CollectorDetailActivity } in package com.example.aplicacionvinilos
+:Sending Touch (ACTION_DOWN): 0:(1539.0,674.0)
+:Sending Touch (ACTION_MOVE): 0:(1527.1396,660.44727)
+:Sending Touch (ACTION_UP): 0:(1511.1709,659.16504)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(318.0,266.0)
+:Sending Touch (ACTION_UP): 0:(319.5166,255.41309)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(820.0,575.0)
+:Sending Touch (ACTION_UP): 0:(808.7871,584.00586)
+Sleeping for 300 milliseconds
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(752.0,519.0)
+:Sending Touch (ACTION_UP): 0:(754.54297,524.00195)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.CollectorDetailActivity } in package com.example.aplicacionvinilos
+:Sending Touch (ACTION_DOWN): 0:(194.0,290.0)
+:Sending Touch (ACTION_MOVE): 0:(194.15527,300.15527)
+:Sending Touch (ACTION_MOVE): 0:(194.81836,307.57617)
+:Sending Touch (ACTION_MOVE): 0:(195.41797,325.458)
+:Sending Touch (ACTION_MOVE): 0:(197.1748,339.4209)
+:Sending Touch (ACTION_MOVE): 0:(198.17676,340.28516)
+:Sending Touch (ACTION_MOVE): 0:(199.01855,343.77637)
+:Sending Touch (ACTION_MOVE): 0:(199.91504,355.82617)
+:Sending Touch (ACTION_UP): 0:(200.25293,362.5205)
+    //[calendar_time:2026-11-28 20:39:35.715  system_uptime:1711516950]
+    // Sending event #1700
+Sleeping for 300 milliseconds
+    //[calendar_time:2026-11-28 20:39:36.016  system_uptime:1711517250]
+    // Sending event #1700
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(669.0,203.0)
+:Sending Touch (ACTION_MOVE): 0:(669.0371,202.94727)
+:Sending Touch (ACTION_MOVE): 0:(669.1758,202.88672)
+:Sending Touch (ACTION_MOVE): 0:(669.2969,202.85645)
+:Sending Touch (ACTION_MOVE): 0:(669.4707,202.7666)
+:Sending Touch (ACTION_UP): 0:(669.48047,202.76367)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1217.0,238.0)
+:Sending Touch (ACTION_UP): 0:(1230.0508,255.94238)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(644.0,606.0)
+:Sending Touch (ACTION_MOVE): 0:(630.63086,603.70703)
+:Sending Touch (ACTION_MOVE): 0:(625.1279,601.8301)
+:Sending Touch (ACTION_UP): 0:(615.43164,601.1699)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.AlbumListActivity } in package com.example.aplicacionvinilos
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Touch (ACTION_DOWN): 0:(715.0,415.0)
+:Sending Touch (ACTION_UP): 0:(729.18066,401.75)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.AlbumDetailActivity } in package com.example.aplicacionvinilos
+:Sending rotation degree=1, persist=false
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1548.0,90.0)
+:Sending Touch (ACTION_UP): 0:(1548.9736,84.44824)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(773.0,524.0)
+:Sending Touch (ACTION_UP): 0:(770.84375,520.55566)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(931.0,456.0)
+:Sending Touch (ACTION_UP): 0:(917.4707,458.71484)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1566.0,186.0)
+:Sending Touch (ACTION_UP): 0:(1567.543,206.06152)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(362.0,46.0)
+:Sending Touch (ACTION_MOVE): 0:(362.50293,63.254883)
+:Sending Touch (ACTION_MOVE): 0:(365.16113,86.90332)
+:Sending Touch (ACTION_MOVE): 0:(368.1045,106.38867)
+:Sending Touch (ACTION_MOVE): 0:(368.23438,130.40625)
+:Sending Touch (ACTION_MOVE): 0:(369.33008,147.62207)
+:Sending Touch (ACTION_MOVE): 0:(371.57812,168.00977)
+:Sending Touch (ACTION_UP): 0:(373.07324,185.7168)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(115.0,582.0)
+:Sending Touch (ACTION_UP): 0:(130.8711,591.93945)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1088.0,638.0)
+:Sending Touch (ACTION_UP): 0:(1066.6543,637.95605)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(218.0,13.0)
+:Sending Touch (ACTION_UP): 0:(235.8418,17.513672)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(687.0,461.0)
+:Sending Touch (ACTION_UP): 0:(690.9033,465.24023)
+Sleeping for 300 milliseconds
+    // Rejecting start of Intent { act=android.app.action.SET_NEW_PARENT_PROFILE_PASSWORD hwFlg=0x2000000 cmp=android/com.android.internal.app.ForwardIntentToParent } in package android
+:Sending Touch (ACTION_DOWN): 0:(1098.0,77.0)
+:Sending Touch (ACTION_UP): 0:(1100.0537,76.40332)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(893.0,579.0)
+:Sending Touch (ACTION_UP): 0:(900.8867,575.6328)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1383.0,520.0)
+:Sending Touch (ACTION_UP): 0:(1377.6514,520.86914)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(724.0,255.0)
+:Sending Touch (ACTION_UP): 0:(714.48535,253.76367)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1151.0,374.0)
+:Sending Touch (ACTION_MOVE): 0:(1150.6436,372.79004)
+:Sending Touch (ACTION_MOVE): 0:(1149.2559,371.64258)
+:Sending Touch (ACTION_UP): 0:(1146.415,360.84082)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1484.0,265.0)
+:Sending Touch (ACTION_UP): 0:(1468.8828,261.9756)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1449.0,507.0)
+:Sending Touch (ACTION_MOVE): 0:(1456.5469,519.7715)
+:Sending Touch (ACTION_MOVE): 0:(1468.999,527.624)
+:Sending Touch (ACTION_MOVE): 0:(1472.377,530.6748)
+:Sending Touch (ACTION_MOVE): 0:(1474.1514,545.15137)
+:Sending Touch (ACTION_MOVE): 0:(1483.252,558.6836)
+:Sending Touch (ACTION_MOVE): 0:(1496.3125,563.7129)
+:Sending Touch (ACTION_MOVE): 0:(1501.0742,573.8721)
+:Sending Touch (ACTION_MOVE): 0:(1514.7266,574.4492)
+:Sending Touch (ACTION_UP): 0:(1517.8848,575.30273)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 82    // KEYCODE_MENU
+:Sending Key (ACTION_UP): 82    // KEYCODE_MENU
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(704.0,384.0)
+:Sending Touch (ACTION_MOVE): 0:(704.22266,376.07617)
+:Sending Touch (ACTION_MOVE): 0:(704.70215,365.95508)
+:Sending Touch (ACTION_UP): 0:(707.4336,353.1494)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1528.0,526.0)
+:Sending Touch (ACTION_UP): 0:(1530.3496,536.4238)
+Sleeping for 300 milliseconds
+:Sending rotation degree=1, persist=true
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1521.0,702.0)
+:Sending Touch (ACTION_MOVE): 0:(1521.5234,712.334)
+:Sending Touch (ACTION_MOVE): 0:(1521.5635,720.0)
+:Sending Touch (ACTION_UP): 0:(1522.3359,720.0)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(540.0,296.0)
+:Sending Touch (ACTION_UP): 0:(539.3721,298.27148)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(638.0,687.0)
+:Sending Touch (ACTION_UP): 0:(639.2988,688.6387)
+Sleeping for 300 milliseconds
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Touch (ACTION_DOWN): 0:(1547.0,506.0)
+:Sending Touch (ACTION_UP): 0:(1547.0098,517.7715)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 21    // KEYCODE_DPAD_LEFT
+:Sending Key (ACTION_UP): 21    // KEYCODE_DPAD_LEFT
+Sleeping for 300 milliseconds
+:Sending rotation degree=0, persist=false
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(120.0,596.0)
+    // Injection Failed
+:Sending Touch (ACTION_UP): 0:(122.82617,594.9541)
+    // Injection Failed
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 113    // KEYCODE_CTRL_LEFT
+:Sending Key (ACTION_UP): 113    // KEYCODE_CTRL_LEFT
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(6.0,328.0)
+:Sending Touch (ACTION_UP): 0:(7.129883,331.12305)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(706.0,1586.0)
+:Sending Touch (ACTION_UP): 0:(704.3594,1600.0)
+Sleeping for 300 milliseconds
+    // Allowing start of Intent { cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+    // activityResuming(com.example.aplicacionvinilos)
+:Sending Touch (ACTION_DOWN): 0:(419.0,242.0)
+:Sending Touch (ACTION_UP): 0:(425.5869,252.95996)
+    //[calendar_time:2026-11-28 20:39:47.986  system_uptime:1711529221]
+    // Sending event #1800
+Sleeping for 300 milliseconds
+    //[calendar_time:2026-11-28 20:39:48.288  system_uptime:1711529522]
+    // Sending event #1800
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(305.0,151.0)
+:Sending Touch (ACTION_UP): 0:(321.31152,148.48633)
+Sleeping for 300 milliseconds
+:Sending rotation degree=2, persist=true
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(536.0,285.0)
+:Sending Touch (ACTION_MOVE): 0:(533.0625,294.72168)
+:Sending Touch (ACTION_MOVE): 0:(524.0869,305.31836)
+:Sending Touch (ACTION_MOVE): 0:(522.95215,312.11133)
+:Sending Touch (ACTION_MOVE): 0:(514.8262,313.46777)
+:Sending Touch (ACTION_MOVE): 0:(513.33594,320.15137)
+:Sending Touch (ACTION_UP): 0:(504.66895,328.53027)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(440.0,268.0)
+:Sending Touch (ACTION_UP): 0:(430.89062,259.33496)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(163.0,969.0)
+:Sending Touch (ACTION_UP): 0:(158.02539,956.08496)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(455.0,788.0)
+:Sending Touch (ACTION_UP): 0:(457.79395,800.24805)
+Sleeping for 300 milliseconds
+:Sending rotation degree=3, persist=false
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(585.0,186.0)
+:Sending Touch (ACTION_MOVE): 0:(578.47656,183.27734)
+:Sending Touch (ACTION_MOVE): 0:(566.6914,178.83301)
+:Sending Touch (ACTION_MOVE): 0:(557.28516,178.63281)
+:Sending Touch (ACTION_MOVE): 0:(536.7207,175.40039)
+:Sending Touch (ACTION_MOVE): 0:(531.6162,172.7539)
+:Sending Touch (ACTION_MOVE): 0:(515.31055,171.25781)
+:Sending Touch (ACTION_UP): 0:(498.41602,170.12988)
+Sleeping for 300 milliseconds
+    // Rejecting start of Intent { cmp=com.hihonor.android.instantshare/com.hihonor.android.hwshare.ui.PermissionRequestFirstUseActivity } in package com.hihonor.android.instantshare
+:Sending Touch (ACTION_DOWN): 0:(238.0,437.0)
+:Sending Touch (ACTION_UP): 0:(239.70605,428.01855)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(348.0,1287.0)
+:Sending Touch (ACTION_UP): 0:(346.2246,1264.3701)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(581.0,689.0)
+:Sending Touch (ACTION_UP): 0:(594.5869,677.27246)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(188.0,1175.0)
+:Sending Touch (ACTION_UP): 0:(188.96875,1180.3633)
+Sleeping for 300 milliseconds
+:Sending rotation degree=3, persist=false
+Sleeping for 300 milliseconds
+:Sending rotation degree=1, persist=true
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(631.0,402.0)
+:Sending Touch (ACTION_UP): 0:(639.7285,414.6045)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 233    // KEYCODE_TV_TELETEXT
+:Sending Key (ACTION_UP): 233    // KEYCODE_TV_TELETEXT
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1257.0,359.0)
+:Sending Touch (ACTION_UP): 0:(1276.9316,361.9746)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/leakcanary.internal.activity.LeakLauncherActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(435.0,30.0)
+:Sending Touch (ACTION_UP): 0:(435.8125,31.75)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(698.0,466.0)
+:Sending Touch (ACTION_UP): 0:(684.79395,474.1006)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 19    // KEYCODE_DPAD_UP
+:Sending Key (ACTION_UP): 19    // KEYCODE_DPAD_UP
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(668.0,261.0)
+:Sending Touch (ACTION_UP): 0:(664.2324,270.6289)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(339.0,110.0)
+:Sending Touch (ACTION_UP): 0:(339.55762,105.0293)
+Sleeping for 300 milliseconds
+:Sending rotation degree=1, persist=true
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(902.0,566.0)
+:Sending Touch (ACTION_UP): 0:(911.7959,563.0801)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(662.0,242.0)
+:Sending Touch (ACTION_UP): 0:(664.1758,241.49805)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1455.0,429.0)
+:Sending Touch (ACTION_UP): 0:(1455.0889,435.20605)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(806.0,3.0)
+:Sending Touch (ACTION_UP): 0:(812.9746,12.174805)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(168.0,663.0)
+:Sending Touch (ACTION_UP): 0:(170.38574,670.40137)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1145.0,113.0)
+:Sending Touch (ACTION_UP): 0:(1148.5635,108.20703)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(642.0,148.0)
+:Sending Touch (ACTION_UP): 0:(640.43164,152.46289)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1516.0,265.0)
+:Sending Touch (ACTION_UP): 0:(1519.9482,262.7881)
+Sleeping for 300 milliseconds
+:Sending rotation degree=3, persist=true
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1586.0,144.0)
+:Sending Touch (ACTION_UP): 0:(1578.6768,144.38086)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(744.0,143.0)
+:Sending Touch (ACTION_UP): 0:(741.042,130.1748)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(71.0,494.0)
+:Sending Touch (ACTION_MOVE): 0:(53.027344,498.19238)
+:Sending Touch (ACTION_MOVE): 0:(49.453125,502.5791)
+:Sending Touch (ACTION_MOVE): 0:(36.396484,503.83203)
+:Sending Touch (ACTION_MOVE): 0:(20.54004,508.0039)
+:Sending Touch (ACTION_MOVE): 0:(8.022461,512.0322)
+:Sending Touch (ACTION_MOVE): 0:(0.0,515.5322)
+:Sending Touch (ACTION_MOVE): 0:(0.0,517.6631)
+:Sending Touch (ACTION_MOVE): 0:(0.0,519.6123)
+:Sending Touch (ACTION_MOVE): 0:(0.0,523.7246)
+:Sending Touch (ACTION_UP): 0:(0.0,526.0244)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(70.0,557.0)
+:Sending Touch (ACTION_MOVE): 0:(70.899414,561.42773)
+:Sending Touch (ACTION_MOVE): 0:(83.25195,570.9492)
+:Sending Touch (ACTION_MOVE): 0:(90.15527,580.96484)
+:Sending Touch (ACTION_MOVE): 0:(103.21777,589.0303)
+:Sending Touch (ACTION_UP): 0:(117.17578,597.1963)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1334.0,195.0)
+    //[calendar_time:2026-11-28 20:40:02.859  system_uptime:1711544099]
+    // Sending event #1900
+:Sending Touch (ACTION_UP): 0:(1333.4863,196.85742)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1140.0,576.0)
+:Sending Touch (ACTION_UP): 0:(1148.832,570.6826)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(976.0,475.0)
+:Sending Touch (ACTION_UP): 0:(970.84375,464.70898)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(430.0,309.0)
+:Sending Touch (ACTION_UP): 0:(427.72656,313.02734)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1550.0,215.0)
+:Sending Touch (ACTION_UP): 0:(1545.6211,220.92871)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(103.0,552.0)
+:Sending Touch (ACTION_MOVE): 0:(116.19629,552.3965)
+:Sending Touch (ACTION_MOVE): 0:(116.268555,552.70605)
+:Sending Touch (ACTION_MOVE): 0:(117.13574,552.94727)
+:Sending Touch (ACTION_UP): 0:(117.90918,553.0127)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 307    // KEYCODE_KEYBOARD_BACKLIGHT_TOGGLE
+:Sending Key (ACTION_UP): 307    // KEYCODE_KEYBOARD_BACKLIGHT_TOGGLE
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1590.0,670.0)
+:Sending Touch (ACTION_UP): 0:(1577.2676,670.65137)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 238    // KEYCODE_TV_SATELLITE_BS
+:Sending Key (ACTION_UP): 238    // KEYCODE_TV_SATELLITE_BS
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(697.0,686.0)
+:Sending Touch (ACTION_UP): 0:(713.8037,685.7627)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(865.0,183.0)
+:Sending Touch (ACTION_MOVE): 0:(863.2324,175.03711)
+:Sending Touch (ACTION_MOVE): 0:(856.8623,171.59766)
+:Sending Touch (ACTION_MOVE): 0:(850.3779,161.9414)
+:Sending Touch (ACTION_MOVE): 0:(846.62695,157.74121)
+:Sending Touch (ACTION_MOVE): 0:(844.88086,156.83008)
+:Sending Touch (ACTION_MOVE): 0:(844.47754,153.8125)
+:Sending Touch (ACTION_MOVE): 0:(842.66797,137.58105)
+:Sending Touch (ACTION_UP): 0:(838.37695,124.23242)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(879.0,118.0)
+:Sending Touch (ACTION_UP): 0:(887.41016,126.11719)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1352.0,685.0)
+:Sending Touch (ACTION_UP): 0:(1348.8193,690.67285)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 20    // KEYCODE_DPAD_DOWN
+:Sending Key (ACTION_UP): 20    // KEYCODE_DPAD_DOWN
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(338.0,30.0)
+:Sending Touch (ACTION_UP): 0:(330.7998,11.885742)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1269.0,284.0)
+:Sending Touch (ACTION_UP): 0:(1264.4961,283.8877)
+Sleeping for 300 milliseconds
+:Sending rotation degree=3, persist=false
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(696.0,300.0)
+:Sending Touch (ACTION_UP): 0:(703.001,292.53125)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(219.0,398.0)
+:Sending Touch (ACTION_UP): 0:(217.48242,414.4453)
+Sleeping for 300 milliseconds
+:Switch: #Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10200000;component=com.example.aplicacionvinilos/.ui.LoginActivity;end
+    // Allowing start of Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=com.example.aplicacionvinilos/.ui.LoginActivity } in package com.example.aplicacionvinilos
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(220.0,559.0)
+:Sending Touch (ACTION_UP): 0:(226.29395,567.75977)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1186.0,34.0)
+:Sending Touch (ACTION_UP): 0:(1180.6992,31.975586)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1009.0,634.0)
+:Sending Touch (ACTION_MOVE): 0:(1013.0127,646.94434)
+:Sending Touch (ACTION_MOVE): 0:(1017.0918,651.16797)
+:Sending Touch (ACTION_MOVE): 0:(1017.9795,652.44727)
+:Sending Touch (ACTION_MOVE): 0:(1023.44336,653.2539)
+:Sending Touch (ACTION_MOVE): 0:(1024.3809,657.28613)
+:Sending Touch (ACTION_UP): 0:(1034.1064,660.73535)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(501.0,225.0)
+:Sending Touch (ACTION_MOVE): 0:(510.125,227.0918)
+:Sending Touch (ACTION_MOVE): 0:(526.9551,228.7002)
+:Sending Touch (ACTION_MOVE): 0:(544.5459,232.48535)
+:Sending Touch (ACTION_MOVE): 0:(557.8076,232.70508)
+:Sending Touch (ACTION_MOVE): 0:(573.3281,234.09375)
+:Sending Touch (ACTION_MOVE): 0:(579.1094,234.91406)
+:Sending Touch (ACTION_MOVE): 0:(591.4199,235.59277)
+:Sending Touch (ACTION_MOVE): 0:(595.44434,235.7373)
+:Sending Touch (ACTION_MOVE): 0:(605.7578,236.7461)
+:Sending Touch (ACTION_UP): 0:(610.0791,241.48145)
+Sleeping for 300 milliseconds
+:Sending Key (ACTION_DOWN): 23    // KEYCODE_DPAD_CENTER
+:Sending Key (ACTION_UP): 23    // KEYCODE_DPAD_CENTER
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(464.0,289.0)
+:Sending Touch (ACTION_UP): 0:(467.04102,285.9248)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(133.0,508.0)
+:Sending Touch (ACTION_MOVE): 0:(131.70801,506.83496)
+:Sending Touch (ACTION_MOVE): 0:(126.94824,502.28027)
+:Sending Touch (ACTION_UP): 0:(123.73535,498.69238)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(283.0,309.0)
+:Sending Touch (ACTION_UP): 0:(285.29297,296.82715)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1222.0,105.0)
+:Sending Touch (ACTION_UP): 0:(1211.5518,99.38672)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1150.0,276.0)
+:Sending Touch (ACTION_UP): 0:(1144.8975,295.37695)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(1297.0,531.0)
+:Sending Touch (ACTION_MOVE): 0:(1288.1094,527.2705)
+:Sending Touch (ACTION_MOVE): 0:(1286.5498,524.5176)
+:Sending Touch (ACTION_MOVE): 0:(1279.0615,522.28516)
+:Sending Touch (ACTION_MOVE): 0:(1263.1045,521.0908)
+:Sending Touch (ACTION_MOVE): 0:(1261.4639,519.23535)
+:Sending Touch (ACTION_MOVE): 0:(1243.0938,516.71875)
+:Sending Touch (ACTION_MOVE): 0:(1228.9014,513.3115)
+:Sending Touch (ACTION_MOVE): 0:(1217.3281,510.02832)
+:Sending Touch (ACTION_MOVE): 0:(1198.1201,508.05566)
+:Sending Touch (ACTION_UP): 0:(1186.2959,504.74902)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(721.0,580.0)
+:Sending Touch (ACTION_UP): 0:(738.58105,594.3779)
+Sleeping for 300 milliseconds
+:Sending Touch (ACTION_DOWN): 0:(114.0,239.0)
+:Sending Touch (ACTION_UP): 0:(118.03223,227.46484)
+Events injected: 2000
+:Sending rotation degree=0, persist=false
+:Dropped: keys=0 pointers=18 trackballs=0 flips=0 rotations=0
+## Network stats: elapsed time=241501ms (0ms mobile, 0ms wifi, 241501ms not connected)
+// Monkey finished
