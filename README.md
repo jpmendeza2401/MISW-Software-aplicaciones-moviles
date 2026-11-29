@@ -17,8 +17,8 @@ Para instalar y ejecutar la aplicación se necesita:
 ### 1. Descargar el APK
 
 1. Ingresa al repositorio del proyecto.
-2. Accede a la carpeta `release`.
-3. Selecciona el archivo `app-debug.apk`.
+2. Accede a la carpeta `release-EntregaFinal`.
+3. Selecciona el archivo `app-local-debug.apk`.
 4. Haz clic en **Download** para descargarlo en tu dispositivo o computador.
 
 ### 2. Transferir el archivo (si aplica)
