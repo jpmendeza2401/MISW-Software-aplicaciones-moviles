@@ -1,0 +1,32 @@
+A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de AplicacionVinilos. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
+
+Ajuste de texto
+[80,673][640,759]
+Esta TextView tiene un ancho fijo y un texto ajustable.
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+Contraste del texto
+[83,1502][637,1537]
+¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?
+La relación de contraste del texto del elemento es 2,37. Esta cifra se basa en un color de primer plano estimado de #575048 y un color de fondo estimado de #121113. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4,50 o a un valor superior.
+
+Ajuste de texto
+com.example.aplicacionvinilos:id/loginButton
+Esta TextView tiene una altura fija y un texto ajustable.
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+Ajuste de texto
+com.example.aplicacionvinilos:id/guestButton
+Esta TextView tiene una altura fija y un texto ajustable.
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+Ajuste de texto
+[0,64][720,192]
+Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable.
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+Descripciones de elementos
+[104,99][608,157]
+Hay varios elementos con la misma descripción.
+El texto hablado de este elemento en el que no se puede hacer clic: "Groove" es idéntico al de otros 1 elementos.
+

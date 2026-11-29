@@ -44,6 +44,8 @@ Tienen extensión `.txt` para que Kraken no los ejecute.
 |---|---|
 | `hu09_teclado_bug.feature.txt` | Defecto conocido: en dispositivo físico el teclado reduce el formulario de comentario a una franja. El escenario falla mientras exista el defecto. |
 | `hu09_comentario_no_aparece_bug.feature.txt` | Defecto conocido: el comentario publicado no aparece en la lista. El escenario falla mientras exista el defecto. |
+| `hu11_coleccion_no_muestra_album_bug.feature.txt` | Defecto conocido (issue #__): al crear un álbum con «Agregar a mi colección», la app confirma el guardado pero el álbum no aparece en la pestaña Álbumes del coleccionista. El escenario falla mientras exista el defecto. |
+| `hu08_tracks_no_muestra_todos_bug.feature.txt` | Defecto conocido (issue #__, misma causa que el de HU11): al agregar un track, la app confirma el guardado pero la lista de tracks del detalle no muestra todos los elementos (7 en el backend, 4 en la app). El escenario falla mientras exista el defecto. |
 | `hu01_roles.feature.txt`, `hu02_roles.feature.txt` | Versión antigua, previa al inicio de sesión. La verificación por rol que sí aplica hoy está en CA09.3. |
 
 Cuando un defecto se corrija, su escenario se mueve a `features/` (un escenario por archivo,

@@ -1,0 +1,52 @@
+A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de AplicacionVinilos. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
+
+Contraste del texto
+com.example.aplicacionvinilos:id/trackDuration
+¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?
+La relación de contraste del texto del elemento es 4,28. Esta cifra se basa en un color de primer plano estimado de #7E7774 y un color de fondo estimado de #121113. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4,50 o a un valor superior.
+
+Contraste del texto
+com.example.aplicacionvinilos:id/trackDuration
+¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?
+La relación de contraste del texto del elemento es 4,28. Esta cifra se basa en un color de primer plano estimado de #7E7774 y un color de fondo estimado de #121113. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4,50 o a un valor superior.
+
+Contraste del texto
+com.example.aplicacionvinilos:id/trackName
+¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?
+La relación de contraste del texto del elemento es 1,06. Esta cifra se basa en un color de primer plano estimado de #1F1E20 y un color de fondo estimado de #1A181B. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4,50 o a un valor superior.
+
+Contraste del texto
+com.example.aplicacionvinilos:id/trackDuration
+¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?
+La relación de contraste del texto del elemento es 1,06. Esta cifra se basa en un color de primer plano estimado de #1F1E20 y un color de fondo estimado de #1A181B. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4,50 o a un valor superior.
+
+Contraste del texto
+[64,789][320,826]
+¿Por qué no aumentas la relación de contraste entre el color de fondo y de primer plano del texto de este elemento?
+La relación de contraste del texto del elemento es 3,62. Esta cifra se basa en un color de primer plano estimado de #7E7774 y un color de fondo estimado de #242126. Te recomendamos que aumentes la relación de contraste del texto de ese elemento a 4,50 o a un valor superior.
+
+Ajuste de texto
+com.example.aplicacionvinilos:id/toolbar
+Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable.
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+Ajuste de texto
+[32,194][688,279]
+Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable.
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe. Es posible que este elemento solo sea parcialmente visible en un contenedor desplazable.
+
+Ajuste de texto
+[32,281][688,377]
+Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable.
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+Ajuste de texto
+[32,379][688,475]
+Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable.
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+Texto no expuesto
+com.example.aplicacionvinilos:id/trackNameInput
+Posible texto detectado: DURACIÓN (M:SS) *
+Comprueba que la etiqueta de accesibilidad de este elemento incluya su texto de forma visible.
+

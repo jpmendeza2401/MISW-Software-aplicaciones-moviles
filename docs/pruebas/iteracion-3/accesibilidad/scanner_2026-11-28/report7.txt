@@ -1,0 +1,27 @@
+A continuación, encontrarás una lista de oportunidades para mejorar la accesibilidad de AplicacionVinilos. Cada elemento corresponde a un área descrita en la captura de pantalla adjunta.
+
+Contraste de la imagen
+com.example.aplicacionvinilos:id/navigation_bar_item_icon_view
+¿Por qué no aumentas la relación de contraste entre los colores de fondo y de primer plano de esta imagen?
+La relación de contraste de la imagen es 2,58. Esta relación se basa en un color de primer plano estimado de #9F8350 y un color de fondo estimado de #4A4458. ¿Por qué no aumentas esta relación a 3,00 o a un valor superior?
+
+Ajuste de texto
+com.example.aplicacionvinilos:id/toolbar
+Este ViewGroup tiene una altura fija y contiene una TextView con texto ajustable.
+Prueba a modificar los LayoutParams para permitir que el texto se amplíe.
+
+Texto no expuesto
+com.example.aplicacionvinilos:id/trackDurationInput
+Posible texto detectado: 2:
+Comprueba que la etiqueta de accesibilidad de este elemento incluya su texto de forma visible.
+
+Texto no expuesto
+com.example.aplicacionvinilos:id/addTrackButton
+Posible texto detectado: La duración debe tener el formato m:ss, por
+Comprueba que la etiqueta de accesibilidad de este elemento incluya su texto de forma visible.
+
+Texto no expuesto
+com.example.aplicacionvinilos:id/addTrackButton
+Posible texto detectado: ejemplo 5:05.
+Comprueba que la etiqueta de accesibilidad de este elemento incluya su texto de forma visible.
+
